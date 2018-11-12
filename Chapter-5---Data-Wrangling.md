@@ -1,0 +1,10 @@
+# Ch 5.4 Collecting Data From the Internet
+
+### Interacting with APIs
+* https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-apis-application-programming-interfaces-5-apis-a-data-scientist-must-know/
+* API example using Requests and Python: https://www.youtube.com/watch?time_continue=141&v=WyOYwfIgPDQ
+
+Additional Resources:
+* Requests: HTTP for Humans - http://docs.python-requests.org/en/master/
+* Using requests: https://www.pythonforbeginners.com/requests/using-requests-in-python
+* GET and POST requests using Python: https://www.geeksforgeeks.org/get-post-requests-using-python/
