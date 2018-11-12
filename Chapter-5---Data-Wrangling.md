@@ -8,3 +8,6 @@
 * Requests: HTTP for Humans - http://docs.python-requests.org/en/master/
 * Using requests: https://www.pythonforbeginners.com/requests/using-requests-in-python
 * GET and POST requests using Python: https://www.geeksforgeeks.org/get-post-requests-using-python/
+
+
+### Relevant Course Notes
