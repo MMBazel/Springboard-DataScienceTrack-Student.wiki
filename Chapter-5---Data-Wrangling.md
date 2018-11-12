@@ -1,3 +1,21 @@
+# Ch 5.1 Data Wrangling with Pandas
+
+### Resources:
+* 
+
+
+### Relevant Course Notes:
+
+* Pandas Foundations:
+* Manipulating DataFrames with Pandas
+* Merging DataFrames with Pandas
+* Cleaning Data in Python
+
+
+
+
+***
+
 # Ch 5.4 Collecting Data From the Internet
 
 ### Interacting with APIs
