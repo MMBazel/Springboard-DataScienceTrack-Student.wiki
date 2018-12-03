@@ -1,7 +1,7 @@
 # Ch 5.1 Data Wrangling with Pandas
 
 ### Resources:
-* 
+* [Video - Pandas from the Ground Up](https://youtu.be/5JnMutdy6Fw)
 
 
 ### Relevant Course Notes:
