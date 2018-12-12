@@ -1,3 +1,5 @@
+![](https://github.com/MMBazel/springboard-program/blob/master/0.jpg)
+
 # Springboard Data Science Career Track
 
 Hi!
@@ -21,7 +23,7 @@ Mikiko
 --------------------------------------------------------------------------------------------------------------------------------
 # Resources List by Unit of Study/Chapter
 
-For a comprehensve list of the projects and corresponding skills needed, please see the list below.
+For a comprehensive list of the projects and corresponding skills needed, please see the list below.
 
 ## 1. The Python Data Science Stack
 Topics covered: 
