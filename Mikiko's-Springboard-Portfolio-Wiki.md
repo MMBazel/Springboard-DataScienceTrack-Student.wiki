@@ -1,13 +1,8 @@
-![alt text](
-       https://github.com/MMBazel/springboard-program/blob/master/small_logo.png?raw=true
-      )
-
-
 # Springboard Data Science Career Track
 
 Hi!
 
-My name is Mikiko Bazeley and this is my repo for the Springboard Data Science Track. 
+My name is Mikiko Bazeley and this is my repo wiki for the Springboard Data Science Track. 
 
 From Oct 2018 to April 2019 I completed a number of projects, including two capstones, as part of the DS track. 
 
@@ -24,7 +19,7 @@ Mikiko
 
 
 --------------------------------------------------------------------------------------------------------------------------------
-# Project List by Unit of Study
+# Resources List by Unit of Study/Chapter
 
 For a comprehensve list of the projects and corresponding skills needed, please see the list below.
 
