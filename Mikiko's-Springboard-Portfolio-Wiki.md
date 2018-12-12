@@ -17,7 +17,7 @@ Mikiko
 
 ![alt text](
        https://media.licdn.com/dms/image/C4D03AQEK3GxIfKJ_jQ/profile-displayphoto-shrink_200_200/0?e=1550102400&v=beta&t=3JpBTvUBaGkCJ4ND1CdL75RQra45oUveMAWVABkVS3s
-      )
+       align="left")
 
 
 --------------------------------------------------------------------------------------------------------------------------------
