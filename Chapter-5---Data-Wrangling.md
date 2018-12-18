@@ -38,6 +38,6 @@
 
 ### Additional resources for data wrangling 
 * [Video: Data analysis in Python with pandas](https://www.youtube.com/watch?v=w26x-z-BdWQ)
-* [https://www.udacity.com/course/data-wrangling-with-mongodb--ud032](Class: Udacity - MongoDB)
+* [Class: Udacity - MongoDB](https://www.udacity.com/course/data-wrangling-with-mongodb--ud032)
 
 ### Relevant Course Notes
