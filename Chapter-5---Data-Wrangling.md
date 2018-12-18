@@ -11,6 +11,13 @@
 * Merging DataFrames with Pandas
 * Cleaning Data in Python
 
+***
+
+# Ch 5.3 Working with Data in Databases
+
+* [Article: Overview of NoSQL databases](https://www.thoughtworks.com/insights/blog/nosql-databases-overview) : 
+
+
 
 
 
