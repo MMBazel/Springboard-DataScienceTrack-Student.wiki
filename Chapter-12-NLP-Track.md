@@ -7,7 +7,7 @@ This section introduces various libraries that you’ll use to perform NLP in Py
 
 
 * [Audio: Data Wrangling with Python](https://talkpython.fm/episodes/show/90/data-wrangling-with-python)
-* [Guide to Nat'l Lang Processing](https://towardsdatascience.com/a-practitioners-guide-to-natural-language-processing-part-i-processing-understanding-text-9f4abfd13e72)
+* [Blog Post: Guide to Nat'l Lang Processing](https://towardsdatascience.com/a-practitioners-guide-to-natural-language-processing-part-i-processing-understanding-text-9f4abfd13e72)
 
 * [Video: Machine Learning with Text in scikit-learn](https://github.com/justmarkham/pycon-2016-tutorial)
 
