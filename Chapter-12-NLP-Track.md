@@ -1,0 +1,6 @@
+# Chapter 12.2 Fundamentals of NLP
+
+This section introduces various libraries that you’ll use to perform NLP in Python, including NLTK, scikit-learn, and spaCy. It covers “traditional” techniques rather than newer deep learning-based techniques you’ll learn in the next section. Although they are older, these techniques are proven and often implemented to produce quick, practical results.
+
+### [Video:Patrick Harrison | Modern NLP in Python](https://www.youtube.com/watch?time_continue=40&v=6zm9NC9uRkk) 
+
