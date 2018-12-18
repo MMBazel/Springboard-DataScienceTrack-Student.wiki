@@ -1,0 +1,1 @@
+* [Powerlifting Notebook ](https://towardsdatascience.com/powerlifting-data-and-exploratory-data-analysis-part-1-6f21d79ac5db)
