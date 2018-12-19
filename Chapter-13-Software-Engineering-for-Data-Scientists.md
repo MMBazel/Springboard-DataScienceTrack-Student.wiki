@@ -26,7 +26,7 @@ In this unit, you’ll learn best practices to help you be a better engineer and
 ### [Video: Stephanie Kim - How to be a 10x Data Scientist](https://www.youtube.com/watch?time_continue=2&v=nFVjLSvK5po) 
 - Using basic principles from the world of software development, this talk covers ideas on how to become a more productive data scientist. This includes common principles such as:
 
-* Not reinventing the wheel by using APIs and libraries (instead of writing your own code)
-* Writing tests to future-proof your code and be your own QA
-* How to make your models available to team members regardless of what language they use
-* How to write your code for production, versioning, and automation
+1. Not reinventing the wheel by using APIs and libraries (instead of writing your own code)
+2. Writing tests to future-proof your code and be your own QA
+3. How to make your models available to team members regardless of what language they use
+4. How to write your code for production, versioning, and automation
