@@ -18,3 +18,4 @@ This section introduces various libraries that you’ll use to perform NLP in Py
 Deep Learning has revolutionized machine learning and data science in general, and NLP is no exception. In this unit, you’ll learn the basics of deep learning as it applies to NLP and go through some practical tools and applications.
 
 * [Video: Deep Learning Demystified](https://www.youtube.com/watch?time_continue=6&v=Q9Z20HCPnww) 
+* [Recurrent Neural Networks (RNN) and Long Short-Term Memory (LSTM)](https://www.youtube.com/watch?time_continue=9&v=WCUNPb-5EYI)
