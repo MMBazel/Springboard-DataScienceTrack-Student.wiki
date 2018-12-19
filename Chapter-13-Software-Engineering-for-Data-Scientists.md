@@ -23,7 +23,7 @@ In this unit, you’ll learn best practices to help you be a better engineer and
 ## Chapter 13.1  -  Write Better Code
 * In this section, you’ll learn the best practices of software engineering that apply to data scientists, including how to write better tests, use libraries and APIs effectively to reduce duplication of work, and how to give better feedback to your colleagues about their code.
 
-[Video: Stephanie Kim - How to be a 10x Data Scientist](https://www.youtube.com/watch?time_continue=2&v=nFVjLSvK5po) - Using basic principles from the world of software development, this talk covers ideas on how to become a more productive data scientist. This includes common principles such as:
+### [Video: Stephanie Kim - How to be a 10x Data Scientist](https://www.youtube.com/watch?time_continue=2&v=nFVjLSvK5po) - Using basic principles from the world of software development, this talk covers ideas on how to become a more productive data scientist. This includes common principles such as:
 
 * Not reinventing the wheel by using APIs and libraries (instead of writing your own code)
 * Writing tests to future-proof your code and be your own QA
