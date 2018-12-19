@@ -28,3 +28,14 @@ In this unit, you’ll learn best practices to help you be a better engineer and
 2. Writing tests to future-proof your code and be your own QA
 3. How to make your models available to team members regardless of what language they use
 4. How to write your code for production, versioning, and automation
+
+
+
+### [Data Science is Software | SciPy 2016 Tutorial | Peter Bull & Isaac Slavitt](https://www.youtube.com/watch?time_continue=1&v=EKUy0TSLg04) 
+- This tutorial provides vital developer lifehacks for the working Jupyter data scientist. You’ll learn the basics of writing good software, which will prepare you to be valuable contributor to your company’s wider engineering organization. You’ll learn the following topics:
+
+1. How to effectively structure your project, using the cookiecutter-datascience package
+1. How to set up a virtual environment, allowing you to abstract the current project you’re working from your other projects
+1. How to use a Linux tool called “make” to create automating parts of your project easier
+1. How to better write your code, so it’s reproducible, meaning you can come back to a project six months later and easily figure out all the things you’ve done
+1. How to modularize your code into packages so you don’t end up writing the same things repeatedly
