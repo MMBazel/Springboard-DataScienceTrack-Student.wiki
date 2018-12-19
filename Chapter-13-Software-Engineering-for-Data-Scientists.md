@@ -31,7 +31,7 @@ In this unit, you’ll learn best practices to help you be a better engineer and
 
 
 
-### [Data Science is Software | SciPy 2016 Tutorial | Peter Bull & Isaac Slavitt](https://www.youtube.com/watch?time_continue=1&v=EKUy0TSLg04) 
+### [Video: Data Science is Software | SciPy 2016 Tutorial | Peter Bull & Isaac Slavitt](https://www.youtube.com/watch?time_continue=1&v=EKUy0TSLg04) 
 - This tutorial provides vital developer lifehacks for the working Jupyter data scientist. You’ll learn the basics of writing good software, which will prepare you to be valuable contributor to your company’s wider engineering organization. You’ll learn the following topics:
 
 1. How to effectively structure your project, using the cookiecutter-datascience package
