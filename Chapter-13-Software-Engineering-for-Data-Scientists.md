@@ -17,3 +17,15 @@ In this unit, you’ll learn best practices to help you be a better engineer and
 * Cauldron notebook: An up-and-coming alternative to Jupyter Notebook, with many software engineering best practices built in.
 * Debugging: A daily activity of any programmer to fix issues in their code, including insertion of print() statements and beyond.
 
+
+***
+
+## Chapter 13.1  -  Write Better Code
+* In this section, you’ll learn the best practices of software engineering that apply to data scientists, including how to write better tests, use libraries and APIs effectively to reduce duplication of work, and how to give better feedback to your colleagues about their code.
+
+[Video: Stephanie Kim - How to be a 10x Data Scientist](https://www.youtube.com/watch?time_continue=2&v=nFVjLSvK5po) - Using basic principles from the world of software development, this talk covers ideas on how to become a more productive data scientist. This includes common principles such as:
+
+* Not reinventing the wheel by using APIs and libraries (instead of writing your own code)
+* Writing tests to future-proof your code and be your own QA
+* How to make your models available to team members regardless of what language they use
+* How to write your code for production, versioning, and automation
