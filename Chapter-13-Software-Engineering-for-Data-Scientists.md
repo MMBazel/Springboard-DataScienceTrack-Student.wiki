@@ -39,3 +39,9 @@ In this unit, you’ll learn best practices to help you be a better engineer and
 1. How to use a Linux tool called “make” to create automating parts of your project easier
 1. How to better write your code, so it’s reproducible, meaning you can come back to a project six months later and easily figure out all the things you’ve done
 1. How to modularize your code into packages so you don’t end up writing the same things repeatedly
+
+
+
+
+### [Video: Erik Rose Constructive Code Review PyCon 2017](https://youtu.be/iNG1a--SIlk) 
+- Too many code reviews are negative and sap the enthusiasm that drives open source. Instead, let’s explore how to give reviews that are truthful but encouraging, boosting the skill level of contributors and the quality of the project. We’ll look at “tact hacks” that nudge communication in a friendly direction, antipatterns to avoid, the pesky human emotions that can tempt us into reviewing poorly, and techniques for leveling up newcomers without losing all your coding time.
