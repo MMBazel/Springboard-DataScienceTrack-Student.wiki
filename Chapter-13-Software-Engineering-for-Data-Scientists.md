@@ -45,3 +45,22 @@ In this unit, you’ll learn best practices to help you be a better engineer and
 
 ### [Video: Erik Rose Constructive Code Review PyCon 2017](https://youtu.be/iNG1a--SIlk) 
 - Too many code reviews are negative and sap the enthusiasm that drives open source. Instead, let’s explore how to give reviews that are truthful but encouraging, boosting the skill level of contributors and the quality of the project. We’ll look at “tact hacks” that nudge communication in a friendly direction, antipatterns to avoid, the pesky human emotions that can tempt us into reviewing poorly, and techniques for leveling up newcomers without losing all your coding time.
+
+
+### [Video: James Powell - So you want to be a Python expert?](https://www.youtube.com/watch?v=cKPlPJyQrt4) 
+- This is an engaging talk that includes highly intuitive and hands-on examples covering concepts that’ll turn you into the Python ninja that everyone wants, including: metaclasses, decorators, generators, and context managers.
+
+
+### [Video: Cauldron with Scott Ernst - Episode 111](https://www.podcastinit.com/episode-111-cauldron-notebook-with-scott-ernst/) 
+- The Cauldron notebook is an up-and-coming alternative to Jupyter notebook with many software engineering best practices built in.
+
+
+***
+
+## Testing and Debugging for Data Scientists
+
+Testing and debugging are often treated as chores by many programmers (and anyone else who writes code). However, when used strategically, these can save you hours of time and many headaches down the line.
+
+
+### [Video: Ned Batchelder: Getting Started Testing - PyCon 2014](https://www.youtube.com/watch?v=FxSsnHeWQBY&feature=youtu.be) 
+- Although many people may view tests as an arduous task, they’re actually a solution to a problem that is important to you: Does my code work? This tutorial shows how Python tests are written and why.
