@@ -9,7 +9,12 @@
 
 ## 8.3 - Exploratory Data Analysis Projects
 
-
+Resources useful for me in solving the mini-projects:
+* [A Gentle Introduction to Normality Tests in Python](https://machinelearningmastery.com/a-gentle-introduction-to-normality-tests-in-python/)
+* [QQ Plot](http://www.statsmodels.org/dev/generated/statsmodels.graphics.gofplots.qqplot.html)
+* [Shapiro test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.shapiro.html)
+* [Normal test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.normaltest.html)
+* [Testing for Normality](https://medium.com/@rrfd/testing-for-normality-applications-with-python-6bf06ed646a9)
 
 
 ## 8.4 - A/B Testing
