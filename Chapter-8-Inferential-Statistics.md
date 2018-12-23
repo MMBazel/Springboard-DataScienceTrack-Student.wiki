@@ -16,7 +16,7 @@ Resources useful for me in solving the mini-projects:
 * [Normal test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.normaltest.html)
 * [Testing for Normality](https://medium.com/@rrfd/testing-for-normality-applications-with-python-6bf06ed646a9)
 * [Statistical Power i.e. Is Your Sample Big Enough?](https://machinelearningmastery.com/statistical-power-and-power-analysis-in-python/)
-
+* [Datacamp: Statistics in Python](https://www.datacamp.com/community/tutorials/python-statistics-data-science)
 
 ## 8.4 - A/B Testing
 
