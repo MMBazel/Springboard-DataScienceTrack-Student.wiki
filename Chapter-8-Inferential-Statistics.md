@@ -15,6 +15,7 @@ Resources useful for me in solving the mini-projects:
 * [Shapiro test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.shapiro.html)
 * [Normal test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.normaltest.html)
 * [Testing for Normality](https://medium.com/@rrfd/testing-for-normality-applications-with-python-6bf06ed646a9)
+* [Statistical Power i.e. Is Your Sample Big Enough?](https://machinelearningmastery.com/statistical-power-and-power-analysis-in-python/)
 
 
 ## 8.4 - A/B Testing
