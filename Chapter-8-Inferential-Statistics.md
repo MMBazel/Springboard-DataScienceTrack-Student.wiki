@@ -25,7 +25,7 @@ General:
 * [Datacamp: Statistics in Python](https://www.datacamp.com/community/tutorials/python-statistics-data-science)
 * [Statistics (scipy.stats) - Docs/Tutorial](https://docs.scipy.org/doc/scipy/reference/tutorial/stats.html)
 * [Minitab: What are parameters, parameter estimates, and sampling distributions?](https://support.minitab.com/en-us/minitab/18/help-and-how-to/statistics/basic-statistics/supporting-topics/data-concepts/what-are-parameters-parameter-estimates-and-sampling-distributions/)
-* [Investopedia: Sampling and Estimation](https://www.investopedia.com/exam-guide/cfa-level-1/quantitative-methods/sampling-estimation.asp)
+* [Investopedia: Introduction to Sampling and Estimation](https://www.investopedia.com/exam-guide/cfa-level-1/quantitative-methods/sampling-estimation.asp)
 
 
 ## 8.4 - A/B Testing
