@@ -10,13 +10,20 @@
 ## 8.3 - Exploratory Data Analysis Projects
 
 Resources useful for me in solving the mini-projects:
+
+Human Temperature EDA:
 * [A Gentle Introduction to Normality Tests in Python](https://machinelearningmastery.com/a-gentle-introduction-to-normality-tests-in-python/)
 * [QQ Plot](http://www.statsmodels.org/dev/generated/statsmodels.graphics.gofplots.qqplot.html)
 * [Shapiro test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.shapiro.html)
 * [Normal test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.normaltest.html)
 * [Testing for Normality](https://medium.com/@rrfd/testing-for-normality-applications-with-python-6bf06ed646a9)
 * [Statistical Power i.e. Is Your Sample Big Enough?](https://machinelearningmastery.com/statistical-power-and-power-analysis-in-python/)
+
+
+General:
 * [Datacamp: Statistics in Python](https://www.datacamp.com/community/tutorials/python-statistics-data-science)
+* [Statistics (scipy.stats) - Docs/Tutorial](https://docs.scipy.org/doc/scipy/reference/tutorial/stats.html)
+
 
 ## 8.4 - A/B Testing
 
