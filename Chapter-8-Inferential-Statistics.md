@@ -20,6 +20,7 @@ Human Temperature EDA:
 * [Statistical Power i.e. Is Your Sample Big Enough?](https://machinelearningmastery.com/statistical-power-and-power-analysis-in-python/)
 * [Blog post: What is a sampling distribution? ](https://www.psychologyinaction.org/psychology-in-action-1/2016/08/13/what-is-a-sampling-distribution)
 * [Bayesian vs Frequentist](https://conversionxl.com/blog/bayesian-frequentist-ab-testing/)
+* [Frequentist vs Bayesian](https://www.quora.com/What-is-the-difference-between-the-Bayesian-hypothesis-testing-and-frequentist-hypothesis-testing-What-are-the-strength-of-each-philosophy)
 
 
 
