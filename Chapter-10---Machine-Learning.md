@@ -33,6 +33,10 @@ Imagine you have some initial data that’s labeled “True/False” or “Spam/
 * [Video: Bias and Regression](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=afe70053-b8b7-43d3-9c2f-f482f479baf7) - 
 [Bias and Regression Powerpoint Slides](https://github.com/cs109/2015/blob/master/Lectures/07-BiasAndRegression.pdf)
 
+Boston Housing Mini Project Help:
+* [log transformation](https://people.duke.edu/~rnau/411log.htm)
+* [more log transform](http://onlinestatbook.com/2/transformations/log.html)
+
 
 # Chapter 10.6 Storytelling Presentation
 
