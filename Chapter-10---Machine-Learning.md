@@ -1,19 +1,27 @@
 # Overview
+This unit covers core machine learning (ML) techniques. It explores supervised and unsupervised learning algorithms and best practices for applying machine learning. The curriculum in this unit represents a balance between technical rigor and practical applications with ML techniques that are most widely used today.  
 
-In this unit, you’ll learn best practices to help you be a better engineer and to work more effectively with and engineering team. As a data scientist, no matter how many algorithms you design, how much data you crunch or charts you create, ultimately, you’ll be writing software. Some companies expect their data scientists to contribute directly to the code base, others have engineers who are around to help translate prototype code to production. No matter which kind of team you’re working with, it’s critical to learn how to be a good citizen of the code base, so that you can make life easier for yourself and the rest of your team. The better your code is, the easier it is to deploy, and the greater the likelihood that you'll see your projects having an impact on the company!
+ You’ll learn a number of machine learning techniques in this unit and apply them to mini-projects for practice. You’ll also apply some of them to your capstone project. Keep your data stories in mind while you build your predictive models. Working through this unit will also help you develop a better sense of the learning track you want to choose.  
 
 
 
 ### What You’ll Learn: Learning Objectives
-* Practice writing better code that provides clarity and comments.
-* Learn best practices in discussing code across teams.
-* Practice testing and debugging code.
+* Learn the basic machine learning algorithms such as:
+* Supervised Learning: linear and logistic regression, SVM, decision trees and random forests, Bayesian methods and text analysis
+* Unsupervised Learning: K-Means clustering
+* Practice applying these algorithms using scikit-learn, and other Python packages, as needed, through mini-projects
+* Explain the strengths and limitations of each machine learning algorithm 
+* Identify the assumptions underlying each machine learning algorithm
+* Determine how to evaluate the performance of each learning algorithm
+* Demonstrate how to arrive at the right algorithm to use in different problem scenarios
 
 
 
 ### Words to Know: Key Terms & Concepts
-* Cauldron notebook: An up-and-coming alternative to Jupyter Notebook, with many software engineering best practices built in.
-* Debugging: A daily activity of any programmer to fix issues in their code, including insertion of print() statements and beyond.
+* Supervised Learning: Algorithms that create a model of the world by looking at labeled examples
+* Unsupervised Learning: Algorithms that create a model of the world using examples without labels
+* Bayesian Analysis: Algorithms based on Bayes Theorem, which makes inferences about the world by combining domain knowledge or assumptions and observed evidence
+* Clustering: A family unsupervised learning algorithms used to automatically find groups in datasets
 
 
 ***
