@@ -7,8 +7,8 @@ This unit covers core machine learning (ML) techniques. It explores supervised a
 
 ### What You’ll Learn: Learning Objectives
 * Learn the basic machine learning algorithms such as:
-* Supervised Learning: linear and logistic regression, SVM, decision trees and random forests, Bayesian methods and text analysis
-* Unsupervised Learning: K-Means clustering
+* **Supervised Learning:** linear and logistic regression, SVM, decision trees and random forests, Bayesian methods and text analysis
+*** Unsupervised Learning:** K-Means clustering
 * Practice applying these algorithms using scikit-learn, and other Python packages, as needed, through mini-projects
 * Explain the strengths and limitations of each machine learning algorithm 
 * Identify the assumptions underlying each machine learning algorithm
@@ -18,10 +18,10 @@ This unit covers core machine learning (ML) techniques. It explores supervised a
 
 
 ### Words to Know: Key Terms & Concepts
-* Supervised Learning: Algorithms that create a model of the world by looking at labeled examples
-* Unsupervised Learning: Algorithms that create a model of the world using examples without labels
-* Bayesian Analysis: Algorithms based on Bayes Theorem, which makes inferences about the world by combining domain knowledge or assumptions and observed evidence
-* Clustering: A family unsupervised learning algorithms used to automatically find groups in datasets
+* **Supervised Learning: **Algorithms that create a model of the world by looking at labeled examples
+* **Unsupervised Learning: **Algorithms that create a model of the world using examples without labels
+* **Bayesian Analysis:** Algorithms based on Bayes Theorem, which makes inferences about the world by combining domain knowledge or assumptions and observed evidence
+* **Clustering:** A family unsupervised learning algorithms used to automatically find groups in datasets
 
 
 ***
