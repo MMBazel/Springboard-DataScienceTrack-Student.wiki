@@ -18,8 +18,8 @@ This unit covers core machine learning (ML) techniques. It explores supervised a
 
 
 ### Words to Know: Key Terms & Concepts
-* **Supervised Learning: ** Algorithms that create a model of the world by looking at labeled examples
-* **Unsupervised Learning: ** Algorithms that create a model of the world using examples without labels
+* **Supervised Learning**:  Algorithms that create a model of the world by looking at labeled examples
+* **Unsupervised Learning**:  Algorithms that create a model of the world using examples without labels
 * **Bayesian Analysis:** Algorithms based on Bayes Theorem, which makes inferences about the world by combining domain knowledge or assumptions and observed evidence
 * **Clustering:** A family unsupervised learning algorithms used to automatically find groups in datasets
 
