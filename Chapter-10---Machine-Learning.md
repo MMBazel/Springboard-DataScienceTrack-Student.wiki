@@ -36,7 +36,11 @@ Imagine you have some initial data that’s labeled “True/False” or “Spam/
 Boston Housing Mini Project Help:
 * [log transformation](https://people.duke.edu/~rnau/411log.htm)
 * [more log transform](http://onlinestatbook.com/2/transformations/log.html)
-
+* [What Is the F-test of Overall Significance in Regression Analysis?](http://blog.minitab.com/blog/adventures-in-statistics-2/what-is-the-f-test-of-overall-significance-in-regression-analysis)
+* [Is it ok to remove the intercept in regression model?](https://stats.stackexchange.com/questions/7948/when-is-it-ok-to-remove-the-intercept-in-a-linear-regression-model)
+* [How is y normally distributed?](https://stats.stackexchange.com/questions/327427/how-is-y-normally-distributed-in-linear-regression)
+* [Statistical forecasting: notes on regression and time series analysis (Duke)](https://people.duke.edu/~rnau/411home.htm)
+* [There is an sklearn metrics module](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics)
 
 # Chapter 10.6 Storytelling Presentation
 
