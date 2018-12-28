@@ -41,6 +41,7 @@ Boston Housing Mini Project Help:
 * [How is y normally distributed?](https://stats.stackexchange.com/questions/327427/how-is-y-normally-distributed-in-linear-regression)
 * [Statistical forecasting: notes on regression and time series analysis (Duke)](https://people.duke.edu/~rnau/411home.htm)
 * [There is an sklearn metrics module](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics)
+* [Why use a t-test in lear regression model?](https://stats.stackexchange.com/questions/344006/understanding-t-test-for-linear-regression)
 
 # Chapter 10.6 Storytelling Presentation
 
