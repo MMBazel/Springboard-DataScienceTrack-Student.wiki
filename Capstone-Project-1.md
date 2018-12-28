@@ -1,0 +1,2 @@
+[How To Add a New Column to Using a Dictionary in Pandas Data Frame ?: Pandas Tutorial](http://cmdlinetips.com/2018/01/how-to-add-a-new-column-to-using-a-dictionary-in-pandas-data-frame/)
+
