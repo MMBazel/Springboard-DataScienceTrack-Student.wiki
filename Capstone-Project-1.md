@@ -24,3 +24,4 @@ https://medium.com/@emredjan/emulating-r-regression-plots-in-python-43741952c034
 
 Understanding Diagnostic Plots for Linear Regression Analysis:
 https://data.library.virginia.edu/diagnostic-plots/
+
