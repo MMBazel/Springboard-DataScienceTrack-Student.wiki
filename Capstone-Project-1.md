@@ -16,3 +16,4 @@ t-test & f-test fundamentals:
 https://magoosh.com/statistics/t-test-f-test-fundamentals-test-statistics/
 
 fitted values versus residuals plot:
+https://medium.com/@emredjan/emulating-r-regression-plots-in-python-43741952c034
