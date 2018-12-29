@@ -4,3 +4,6 @@
 Reading an OLS printout - http://www.nlreg.com/results.htm
 
 Reading an OLS printout - http://efavdb.com/interpret-linear-regression/
+
+The relationship between the t-stat and f-stat for simple linear regression models:
+http://www-ist.massey.ac.nz/dstirlin/CAST/CAST/HsimpleAnova/simpleAnova3.html
