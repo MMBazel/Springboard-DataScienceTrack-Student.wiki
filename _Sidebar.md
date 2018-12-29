@@ -1,1 +1,1 @@
-![](https://media.licdn.com/dms/image/C4D03AQEK3GxIfKJ_jQ/profile-displayphoto-shrink_200_200/0?e=1550102400&v=beta&t=3JpBTvUBaGkCJ4ND1CdL75RQra45oUveMAWVABkVS3s)
+![](https://course_report_production.s3.amazonaws.com/rich/rich_files/rich_files/1157/s300/springboard-logo.png)
