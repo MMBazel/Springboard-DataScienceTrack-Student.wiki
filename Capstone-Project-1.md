@@ -10,3 +10,7 @@ http://www-ist.massey.ac.nz/dstirlin/CAST/CAST/HsimpleAnova/simpleAnova3.html
 
 More about f-stat and t-stat:
 https://www.mathworks.com/help/stats/f-statistic-and-t-statistic.html
+
+
+t-test & f-test fundamentals:
+https://magoosh.com/statistics/t-test-f-test-fundamentals-test-statistics/
