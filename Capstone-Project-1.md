@@ -14,3 +14,5 @@ https://www.mathworks.com/help/stats/f-statistic-and-t-statistic.html
 
 t-test & f-test fundamentals:
 https://magoosh.com/statistics/t-test-f-test-fundamentals-test-statistics/
+
+fitted values versus residuals plot:
