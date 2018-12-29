@@ -15,6 +15,8 @@ https://www.mathworks.com/help/stats/f-statistic-and-t-statistic.html
 t-test & f-test fundamentals:
 https://magoosh.com/statistics/t-test-f-test-fundamentals-test-statistics/
 
+
+Amazing resources for the linear regression mini-project:
 fitted values versus residuals plot:
 https://medium.com/@emredjan/emulating-r-regression-plots-in-python-43741952c034
 
