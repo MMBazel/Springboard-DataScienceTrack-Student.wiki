@@ -2,3 +2,4 @@
 
 
 Reading an OLS printout - http://www.nlreg.com/results.htm
+Reading an OLS printout - http://efavdb.com/interpret-linear-regression/
