@@ -14,3 +14,5 @@ https://en.wikipedia.org/wiki/Hyperparameter_optimization#Grid_search
 https://python-graph-gallery.com/43-use-categorical-variable-to-color-scatterplot-seaborn/
 
 https://stackoverflow.com/questions/268272/getting-key-with-maximum-value-in-dictionary/35256685
+
+https://github.com/czapol/Springboard-Projects/blob/master/Regression/logistic_regression/Mini_Project_Logistic_Regression.ipynb
