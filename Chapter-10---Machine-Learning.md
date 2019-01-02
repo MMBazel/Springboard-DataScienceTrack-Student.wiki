@@ -62,6 +62,7 @@ The algorithms that we’ve studied so far are only the simplest ones in machine
 [View slides here](https://github.com/cs109/2015/blob/master/Lectures/12-Ensemble%20Learning%20and%20Random%20Forests.pdf)
 
 
+* [Article: Gradient Boosting from Scratch](https://medium.com/mlreview/gradient-boosting-from-scratch-1e317ae4587d) - Gradient Boosting is a relatively new ensemble algorithm that has done very well in many kaggle competitions. This article is a great, easy-to-follow summary of how this technique works.
 
 ***
 
