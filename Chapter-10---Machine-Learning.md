@@ -66,6 +66,32 @@ The algorithms that we’ve studied so far are only the simplest ones in machine
 
 ***
 
+# Chapter 10.3 Bayesian Methods and Text Data
+
+Bayesian methods are a powerful suite of techniques that are gaining traction in the world of data science. Unlike most other classification methods, which are discriminative (i.e. they give you a classification boundary), Bayesian methods are generative (i.e.they give you a model to generate the data, allowing you to infer statistical properties of the data). In practice, Bayesian methods are often used in text analysis and spam/fraud detection.
+
+* [Video: Bayes Theorem and Bayesian Methods](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=233f6c34-306f-481b-8ea5-be33076eb6a8) - In this lecture, you’ll learn about Bayes Theorem and algorithms like Naive Bayes in the context of text analysis. Overall, Bayesian methods are a powerful set of machine learning tools that have many applications. As you watch this lecture, please pay close attention to the introduction of Naive Bayes (30:00) and the independence assumptions that it makes. [View the presentation slides here.](https://github.com/cs109/2015/blob/master/Lectures/16-BayesianMethods.pdf) 
+
+* [Video: Sentiment Classification Using Scikit-Learn](https://www.youtube.com/watch?time_continue=1&v=y3ZTKFZ-1QQ) - Ryan Rosario, a Springboard mentor and Facebook Data Scientist, demonstrates practical text analysis and machine learning.
+
+***
+
+# Chapter 10.4 Best Practices
+
+Bayesian methods are a powerful suite of techniques that are gaining traction in the world of data science. Unlike most other classification methods, which are discriminative (i.e. they give you a classification boundary), Bayesian methods are generative (i.e. they give you a model to generate the data, allowing you toinfer statistical properties of the data). In practice, Bayesian methods are often used in text analysis and spam/fraud detection.
+
+At this point, we’ve learned different techniques and methods, both for performing supervised learning as well as for evaluating machine learning models. How do we put them all together? What are some common tips and tricks for well-designed and effective models?
+
+Some of the concepts in the following sections require a basic understanding of linear algebra. If you’d like a refresher on linear algebra, here's a quick summary. [Linear Algebra refresher](https://www.khanacademy.org/math/linear-algebra)
+
+* [Video: Best Practices in Supervised Learning](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=b33eec92-d049-4353-a904-5054eb718aff) - This video explores the best practices in supervised learning, an important skill to have not only on the job but also in interviews. [https://github.com/cs109/2015/raw/master/Lectures/13-BestPractices_Recommendations.pdf](slide deck here)
+
+* [Best Practices Part 2](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=afee45b9-dcf5-4f29-bc60-871aa78f1cf8) - [Presentation here](https://github.com/cs109/2015/blob/master/Lectures/14-Recommendations_MapReduce.pdf)
+
+
+
+
+***
 # Chapter 10.6 Storytelling Presentation
 
 * [Book: Resonate](https://www.amazon.com/Resonate-Present-Stories-Transform-Audiences/dp/0470632011)
