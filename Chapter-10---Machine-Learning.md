@@ -43,6 +43,35 @@ Boston Housing Mini Project Help:
 * [There is an sklearn metrics module](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics)
 * [Why use a t-test in lear regression model?](https://stats.stackexchange.com/questions/344006/understanding-t-test-for-linear-regression)
 
+***
+
+# Chapter 10.2 SVM and Trees
+
+The algorithms that we’ve studied so far are only the simplest ones in machine learning. The algorithms assume that the dataset they work on has a relatively straightforward structure. For example, both linear and logistic regression assume that data is mostly described by drawing a straight line. But, what if that’s not true?
+
+* [Video: SVM and Evaluation](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=f21fcc8f-93a8-49f6-9ff8-0f339b0728bd)
+
+There are many advanced algorithms that handle more complex datasets, and Support Vector Machines (SVM) are among the most popular. In this Harvard University lecture, you'll learn about SVMs and fundamentals of model evaluation. After skipping the first five minutes of the lecture, please pay close attention to kernel functions (37:00) and the kernel trick. Also, at the end of the lecture, starting at 1:05, you’ll learn about error measures, such as true and false positive rates, ROC curves, precision, and recall. These concepts are critical for both your work as a data scientist and your job interviews. According to hiring managers, many candidates underrate the importance of these ideas and stumble over them in interviews. Make sure you’re a cut above the rest by mastering these concepts! [PResentation here](https://github.com/cs109/2015/blob/master/Lectures/10-SVMAndEvaluation.pdf)
+
+
+
+* [Video: Decision Trees](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=8892a8b7-25eb-4bc5-80b6-47b9cf681a05)
+
+Tree-based algorithms (e.g. decision trees and random forests) are some of the most popular and effective classification and regression algorithms, especially for complex datasets. In this Harvard University lecture, you’ll learn about decision trees (5:00) and understand ensemble methods, specifically starting with bagging (1:00). By the end of the lecture, you’ll be able to summarize how decision trees work, which is an important question that comes up during job interviews. View the presentation slides [here](https://github.com/cs109/2015/blob/master/Lectures/11-DecisionTreesAndRandomForest.pdf)
+
+
+* [Video: Using Random Forests in Python](https://www.youtube.com/watch?time_continue=7&v=6O4kASc-SDE)
+
+This talk covers the internals of how random forests are implemented in scikit-learn, applications that are well-suited to the use of random forests, and Python code samples to demonstrate their use.
+
+* [Video: Ensemble Methods](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=4831ebf0-7832-42c5-9339-5b5e08dd3e92)
+How do you select which of the learning algorithms to use? It’s often said that people like having their cake and eating it, too. The machine learning equivalent of that proverb is ensemble methods, which is a learning algorithm that constructs a set of classifiers and to identify new data points using a combination of predictions. Ensembles tend to be more accurate and robust than single classifiers. This Harvard University lecture starts with random forests (8:00), which is essentially bagging for decision trees. The talk then covers a different approach to ensemble learning called boosting (25:00), specifically a technique called AdaBoost (30:00). 
+[View slides here](https://github.com/cs109/2015/blob/master/Lectures/12-Ensemble%20Learning%20and%20Random%20Forests.pdf)
+
+
+
+***
+
 # Chapter 10.6 Storytelling Presentation
 
 * [Book: Resonate](https://www.amazon.com/Resonate-Present-Stories-Transform-Audiences/dp/0470632011)
