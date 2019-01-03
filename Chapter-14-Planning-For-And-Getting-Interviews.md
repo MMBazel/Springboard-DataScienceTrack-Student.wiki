@@ -29,3 +29,10 @@ The Data Science Career Track Course has emphasized the importance of building a
 ## Chapter 14.1  -  Create (or Update) Your Data Science Resume
  
 * [Creating a Data Science Resume](https://will-stanton.com/creating-a-great-data-science-resume/)
+
+
+***
+
+## Chapter 14.3  -  Get interviews using your network
+ 
+* [Part 11: All the best advice we could find on how to get a job](https://80000hours.org/career-guide/how-to-get-a-job/#stage-1-leads)
