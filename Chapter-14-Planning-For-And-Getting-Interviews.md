@@ -18,10 +18,10 @@ The Data Science Career Track Course has emphasized the importance of building a
 
 ### Words to Know: Key Terms & Concepts
 
-* Readability: How easy it is to go through your resume. 
-* Keywords: Recruiters scan a resume for keywords, examples for a DS position may be "Machine Learning" or Regression"
-* Referral: The process of having someone in a company forward your application/profile to the recruiting team/hiring manager.
-* Hiring manager: The person in a company responsible for hiring for a specific role, often the manager post hire. 
+* **Readability:** How easy it is to go through your resume. 
+* **Keywords:** Recruiters scan a resume for keywords, examples for a DS position may be "Machine Learning" or Regression"
+* **Referral:** The process of having someone in a company forward your application/profile to the recruiting team/hiring manager.
+* **Hiring manager:** The person in a company responsible for hiring for a specific role, often the manager post hire. 
 
 
 ***
