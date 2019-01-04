@@ -3,3 +3,5 @@
 https://stackoverflow.com/questions/13445241/replacing-blank-values-white-space-with-nan-in-pandas
 
 https://stackoverflow.com/questions/37840812/pandas-subtracting-two-date-columns-and-the-result-being-an-integer
+
+https://www.dataquest.io/blog/regular-expressions-data-scientists/
