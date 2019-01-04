@@ -1,2 +1,5 @@
 [How To Add a New Column to Using a Dictionary in Pandas Data Frame ?: Pandas Tutorial](http://cmdlinetips.com/2018/01/how-to-add-a-new-column-to-using-a-dictionary-in-pandas-data-frame/)
 
+https://stackoverflow.com/questions/13445241/replacing-blank-values-white-space-with-nan-in-pandas
+
+https://stackoverflow.com/questions/37840812/pandas-subtracting-two-date-columns-and-the-result-being-an-integer
