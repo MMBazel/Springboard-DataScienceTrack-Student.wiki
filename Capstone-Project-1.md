@@ -7,3 +7,5 @@ https://stackoverflow.com/questions/37840812/pandas-subtracting-two-date-columns
 https://www.dataquest.io/blog/regular-expressions-data-scientists/
 
 https://python-graph-gallery.com/all-charts/
+
+https://stats.stackexchange.com/questions/95797/how-to-split-the-dataset-for-cross-validation-learning-curve-and-final-evaluat
