@@ -9,3 +9,5 @@ https://www.dataquest.io/blog/regular-expressions-data-scientists/
 https://python-graph-gallery.com/all-charts/
 
 https://stats.stackexchange.com/questions/95797/how-to-split-the-dataset-for-cross-validation-learning-curve-and-final-evaluat
+
+https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-on-values-in-a-column-in-pandas/46165056#46165056
