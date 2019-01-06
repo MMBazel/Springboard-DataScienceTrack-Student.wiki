@@ -24,3 +24,5 @@ https://dscareercommunity.springboard.com/t/36fk0c/project-feedback-requested-ba
 https://github.com/cs109/2015lab10/blob/master/TextAnalysis.ipynb
 
 https://dscareercommunity.springboard.com/t/h4t144/naive-bayes-mini-project-help
+
+https://github.com/rajeshdsar/Naive_bayes/blob/master/Mini_Project_Naive_Bayes.ipynb
