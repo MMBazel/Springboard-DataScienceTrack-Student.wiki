@@ -16,3 +16,4 @@ https://towardsdatascience.com/machine-learning-nlp-text-classification-using-sc
 
 https://dscareercommunity.springboard.com/t/36fk0c/project-feedback-requested-basic-text-classification-with-naive-bayes
 https://github.com/cs109/2015lab10/blob/master/TextAnalysis.ipynb
+https://dscareercommunity.springboard.com/t/h4t144/naive-bayes-mini-project-help
