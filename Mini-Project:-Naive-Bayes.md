@@ -39,3 +39,8 @@ Why optimize max log probability instead of probability?
 * https://blog.metaflow.fr/ml-notes-why-the-log-likelihood-24f7b6c40f83
 * https://stats.stackexchange.com/questions/174481/why-to-optimize-max-log-probability-instead-of-probability
 * https://en.wikipedia.org/wiki/Likelihood_function#Log-likelihood
+
+
+Super helpful
+https://github.com/cs109/2015lab10/blob/master/TextAnalysis.ipynb
+https://github.com/rajeshdsar/Naive_bayes/blob/master/Mini_Project_Naive_Bayes.ipynb
