@@ -31,3 +31,20 @@ https://scholarworks.rit.edu/cgi/viewcontent.cgi?referer=https://www.google.com/
 https://www.researchgate.net/publication/317845014_Identifying_child_abuse_through_text_mining_and_machine_learning
 https://ro.ecu.edu.au/cgi/viewcontent.cgi?article=1044&context=asi
 https://www.dmnews.com/channel-marketing/social/news/13055037/facebook-finally-turns-ai-on-terrorist-propaganda
+https://datascientistinsights.com/2016/01/23/using-nlp-and-bayesian-logic-to-automatically-classify-terrorism-events/
+https://cordis.europa.eu/project/rcn/210220/factsheet/en
+
+
+https://www.glassdoor.com/Job/nlp-data-scientist-jobs-SRCH_KO0,18.htm
+
+Interesting projects:
+https://nycdatascience.com/blog/student-works/majority-illusion-effect-on-news-through-social-media/
+https://nycdatascience.com/blog/student-works/capstone/fashion-rec/
+https://nycdatascience.com/blog/student-works/spatial-data-science-applied-arcpy-scikit-learn-for-predicting-hotel-room-prices/
+https://nycdatascience.com/blog/student-works/employee-retention-analysis-capstone/
+https://nycdatascience.com/blog/student-works/web-scraping/build-near-real-time-twitter-streaming-analytical-pipeline-scratch-using-spark-aws/
+https://nycdatascience.com/blog/student-works/knowhere-app-automatically-profiling-commute-using-smart-phone-sensor-data/
+https://nycdatascience.com/blog/student-works/book-rating-prediction-recommendation-engine/
+https://nycdatascience.com/blog/student-works/15212/
+https://www.datasciencecentral.com/profiles/blogs/sample-projects-for-data-scientists-in-training
+https://cds.nyu.edu/text-data-speaker-series/
