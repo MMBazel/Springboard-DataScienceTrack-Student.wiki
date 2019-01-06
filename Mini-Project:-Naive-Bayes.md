@@ -35,3 +35,6 @@ What is log-likelihood?
 * https://www.statlect.com/glossary/log-likelihood
 * https://newonlinecourses.science.psu.edu/stat504/node/27/
 
+Why optimize max log probability instead of probability?
+* https://blog.metaflow.fr/ml-notes-why-the-log-likelihood-24f7b6c40f83
+* https://stats.stackexchange.com/questions/174481/why-to-optimize-max-log-probability-instead-of-probability
