@@ -26,3 +26,12 @@ https://github.com/cs109/2015lab10/blob/master/TextAnalysis.ipynb
 https://dscareercommunity.springboard.com/t/h4t144/naive-bayes-mini-project-help
 
 https://github.com/rajeshdsar/Naive_bayes/blob/master/Mini_Project_Naive_Bayes.ipynb
+
+
+What is log-likelihood? 
+* http://mathworld.wolfram.com/Likelihood.html - "Likelihood is the hypothetical probability that an event that has already occurred would yield a specific outcome. The concept differs from that of a probability in that a probability refers to the occurrence of future events, while a likelihood refers to past events with known outcomes."
+* http://mathworld.wolfram.com/LikelihoodFunction.html
+* http://mathworld.wolfram.com/Log-LikelihoodFunction.html
+* https://www.statlect.com/glossary/log-likelihood
+* https://newonlinecourses.science.psu.edu/stat504/node/27/
+
