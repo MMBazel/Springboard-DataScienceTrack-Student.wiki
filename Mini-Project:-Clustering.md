@@ -1,0 +1,9 @@
+https://www.scss.tcd.ie/~houldinb/ST3011_files/ST3011slides9.pdf
+
+https://uc-r.github.io/kmeans_clustering
+http://eric.univ-lyon2.fr/~ricco/cours/slides/en/classif_interpretation.pdf
+https://hlab.stanford.edu/brian/error_sum_of_squares.html
+
+http://blog.yhat.com/posts/customer-segmentation-using-python.html
+
+https://www.datanovia.com/en/lessons/determining-the-optimal-number-of-clusters-3-must-know-methods/
