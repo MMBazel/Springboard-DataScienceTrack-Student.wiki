@@ -7,3 +7,7 @@ https://hlab.stanford.edu/brian/error_sum_of_squares.html
 http://blog.yhat.com/posts/customer-segmentation-using-python.html
 
 https://www.datanovia.com/en/lessons/determining-the-optimal-number-of-clusters-3-must-know-methods/
+
+https://dscareercommunity.springboard.com/t/m2jvaz/exercise-3-on-customer-segmentation-using-clustering
+
+https://dscareercommunity.springboard.com/t/h4fdv4/project-feedback-requested-customer-segmentation-using-clustering
