@@ -14,4 +14,8 @@ https://dscareercommunity.springboard.com/t/h4fdv4/project-feedback-requested-cu
 
 Examples: 
 https://github.com/wmirecon/Springboard_mini_projects/blob/master/clustering/Scheinert%20Mini_Project_Clustering%205oct17.ipynb
+
+
 https://github.com/tmcdunn/springboard-customer_clustering/blob/master/Clustering_exercises.ipynb
+
+http://blog.yhat.com/posts/customer-segmentation-using-python.html
