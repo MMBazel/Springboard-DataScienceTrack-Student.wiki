@@ -11,3 +11,7 @@ https://www.datanovia.com/en/lessons/determining-the-optimal-number-of-clusters-
 https://dscareercommunity.springboard.com/t/m2jvaz/exercise-3-on-customer-segmentation-using-clustering
 
 https://dscareercommunity.springboard.com/t/h4fdv4/project-feedback-requested-customer-segmentation-using-clustering
+
+Examples: 
+https://github.com/wmirecon/Springboard_mini_projects/blob/master/clustering/Scheinert%20Mini_Project_Clustering%205oct17.ipynb
+https://github.com/tmcdunn/springboard-customer_clustering/blob/master/Clustering_exercises.ipynb
