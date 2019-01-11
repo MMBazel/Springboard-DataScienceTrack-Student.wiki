@@ -23,3 +23,7 @@ https://stackoverflow.com/questions/26646191/pandas-groupby-month-and-year
 https://stackoverflow.com/questions/23891575/how-to-merge-two-dataframes-side-by-side
 
 https://seaborn.pydata.org/examples/wide_data_lineplot.html
+
+
+===> Really good tutorial on how to build a logistic regression model:
+https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
