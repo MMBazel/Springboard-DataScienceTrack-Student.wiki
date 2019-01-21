@@ -9,3 +9,9 @@ Human Body Temp:
 
 
 Racial Bias:
+
+* https://dscareercommunity.springboard.com/t/x1da0c/feedback-for-racial-discrimination-mini-project
+* https://github.com/tmcdunn/springboard-racial_descrimination/blob/master/Racial_Discrimination_exercise.ipynb
+* https://dscareercommunity.springboard.com/t/k9kvjk/racial-discrimination-project-feedback
+* https://dscareercommunity.springboard.com/t/h4zg5v/inferential-statistics-mini-project-need-feedback
+* https://dscareercommunity.springboard.com/t/h4gncj
