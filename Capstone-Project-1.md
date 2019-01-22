@@ -27,3 +27,10 @@ https://seaborn.pydata.org/examples/wide_data_lineplot.html
 
 ===> Really good tutorial on how to build a logistic regression model:
 https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
+
+
+====> Random Forest
+* https://towardsdatascience.com/random-forest-in-python-24d0893d51c0
+* https://www.datacamp.com/community/tutorials/random-forests-classifier-python
+* https://stackabuse.com/random-forest-algorithm-with-python-and-scikit-learn/
+* https://machinelearningmastery.com/implement-random-forest-scratch-python/
