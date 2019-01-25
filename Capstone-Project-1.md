@@ -34,3 +34,22 @@ https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-
 * https://www.datacamp.com/community/tutorials/random-forests-classifier-python
 * https://stackabuse.com/random-forest-algorithm-with-python-and-scikit-learn/
 * https://machinelearningmastery.com/implement-random-forest-scratch-python/
+* https://en.wikipedia.org/wiki/Random_forest
+
+
+====> Boosted
+* https://www.analyticsvidhya.com/blog/2016/02/complete-guide-parameter-tuning-gradient-boosting-gbm-python/
+* https://nycdatascience.com/blog/meetup/featured-talk-1-kaggle-data-scientist-owen-zhang/
+* https://datascienceplus.com/extreme-gradient-boosting-with-python/
+* https://medium.com/mlreview/gradient-boosting-from-scratch-1e317ae4587d
+* http://benalexkeen.com/gradient-boosting-in-python-using-scikit-learn/
+* https://machinelearningmastery.com/gentle-introduction-gradient-boosting-algorithm-machine-learning/
+* https://towardsdatascience.com/boosting-in-machine-learning-and-the-implementation-of-xgboost-in-python-fb5365e9f2a0
+
+
+* https://scikit-learn.org/stable/auto_examples/model_selection/plot_roc.html#sphx-glr-auto-examples-model-selection-plot-roc-py
+
+Napoleon march
+* https://robots.thoughtbot.com/analyzing-minards-visualization-of-napoleons-1812-march
+* https://blog.ouseful.info/2017/11/28/quick-round-up-visualising-flows-using-network-and-sankey-diagrams-in-python-and-r/
+* https://plotlyblog.tumblr.com/post/120532468127/how-to-analyze-data-seven-modern-remakes-of-the
