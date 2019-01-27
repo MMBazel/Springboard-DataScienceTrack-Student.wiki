@@ -47,4 +47,27 @@ https://nycdatascience.com/blog/student-works/knowhere-app-automatically-profili
 https://nycdatascience.com/blog/student-works/book-rating-prediction-recommendation-engine/
 https://nycdatascience.com/blog/student-works/15212/
 https://www.datasciencecentral.com/profiles/blogs/sample-projects-for-data-scientists-in-training
-https://cds.nyu.edu/text-data-speaker-series/
+https://cds.nyu.edu/text-data-speaker-series/'
+
+
+
+NLP Projects with Cases:
+* Get emails with cases using "Cases with Emails Report" from sfdc and narrow the analysis to the first email that generates the case i.e. the customer query
+* https://emerj.com/ai-podcast-interviews/nlp-for-customer-service-how-does-it-work/
+* https://spacy.io/
+* https://www.expertsystem.com/importance-of-nlp/
+* https://blog.insightdatascience.com/how-to-solve-90-of-nlp-problems-a-step-by-step-guide-fda605278e4e
+* https://www.answeriq.com/blog/ai-101-the-basics-of-automation-for-customer-support
+* https://venturebeat.com/2017/10/18/natural-language-processing-is-improving-automated-customer-support/
+* https://www.forbes.com/sites/bernardmarr/2018/04/30/27-incredible-examples-of-ai-and-machine-learning-in-practice/#487532bd7502
+* https://blog.aimultiple.com/customer-service-ai/
+https://callminer.com/blog/leveraging-natural-language-processing-to-its-fullest/
+* https://conferences.oreilly.com/strata/strata-ca-2018/public/schedule/detail/63661
+* https://www.kdnuggets.com/2018/08/practitioners-guide-processing-understanding-text-2.html
+
+* https://www.kdnuggets.com/2018/08/practitioners-guide-processing-understanding-text-2.html
+
+
+Chatbots:
+* https://chatbotslife.com/ultimate-guide-to-leveraging-nlp-machine-learning-for-you-chatbot-531ff2dd870c
+* https://chatbotslife.com/ultimate-guide-to-leveraging-nlp-machine-learning-for-you-chatbot-531ff2dd870c
