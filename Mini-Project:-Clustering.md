@@ -19,3 +19,5 @@ https://github.com/wmirecon/Springboard_mini_projects/blob/master/clustering/Sch
 https://github.com/tmcdunn/springboard-customer_clustering/blob/master/Clustering_exercises.ipynb
 
 http://blog.yhat.com/posts/customer-segmentation-using-python.html
+
+https://nikkimarinsek.com/blog/7-ways-to-label-a-cluster-plot-python
