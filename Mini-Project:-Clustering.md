@@ -21,3 +21,5 @@ https://github.com/tmcdunn/springboard-customer_clustering/blob/master/Clusterin
 http://blog.yhat.com/posts/customer-segmentation-using-python.html
 
 https://nikkimarinsek.com/blog/7-ways-to-label-a-cluster-plot-python
+
+https://www.kaggle.com/dhanyajothimani/basic-visualization-and-clustering-in-python
