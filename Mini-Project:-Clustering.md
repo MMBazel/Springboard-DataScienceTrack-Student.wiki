@@ -27,4 +27,9 @@ https://www.kaggle.com/dhanyajothimani/basic-visualization-and-clustering-in-pyt
 
 Awesome resources:
 
-* Plotting multiindex barcharts
+* Plotting multiindex barcharts: https://stackoverflow.com/questions/34248741/plotting-pandas-multiindex-bar-chart
+* https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.sort_index.html
+* https://stackoverflow.com/questions/19384532/how-to-count-number-of-rows-per-group-and-other-statistics-in-pandas-group-by
+*https://pandas.pydata.org/pandas-docs/version/0.18/generated/pandas.MultiIndex.rename.html
+*https://stackoverflow.com/questions/43545879/bar-chart-with-multiple-labels
+*https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.sort_index.html
