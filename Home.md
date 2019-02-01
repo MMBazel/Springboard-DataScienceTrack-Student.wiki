@@ -89,9 +89,7 @@ story.
 
 
 You will work on two capstone projects that involve the following:
-*               1. Formulating a problem based on exploratory data analysis;
-*               2. Building a model and transforming data so that it can be input to an algorithm;
-*               3. Iteratively evaluating performance, and adapting model/data input to figure out if
-*               more data or a different algorithm is needed to best solve the problem.
-*               If you choose one of our specialization tracks, your second capstone project will be
-*               related directly to the specialization of your choice.
+* 1. Formulating a problem based on exploratory data analysis;
+* 2. Building a model and transforming data so that it can be input to an algorithm;
+* 3. Iteratively evaluating performance, and adapting model/data input to figure out if more data or a different algorithm is needed to best solve the problem. If you choose one of our specialization tracks, your second capstone project will be
+related directly to the specialization of your choice.
