@@ -27,6 +27,7 @@ https://seaborn.pydata.org/examples/wide_data_lineplot.html
 
 ===> Really good tutorial on how to build a logistic regression model:
 https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
+https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-columns
 
 
 ====> Random Forest
