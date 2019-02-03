@@ -58,3 +58,4 @@ Napoleon march
 
 Data Cleaning:
 * https://stackoverflow.com/questions/28651079/pandas-unstack-problems-valueerror-index-contains-duplicate-entries-cannot-re
+* http://www.datasciencemadesimple.com/reshape-long-wide-pandas-python-pivot-function/
