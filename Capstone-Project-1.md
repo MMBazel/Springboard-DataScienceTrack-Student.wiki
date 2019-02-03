@@ -54,3 +54,7 @@ Napoleon march
 * https://robots.thoughtbot.com/analyzing-minards-visualization-of-napoleons-1812-march
 * https://blog.ouseful.info/2017/11/28/quick-round-up-visualising-flows-using-network-and-sankey-diagrams-in-python-and-r/
 * https://plotlyblog.tumblr.com/post/120532468127/how-to-analyze-data-seven-modern-remakes-of-the
+
+
+Data Cleaning:
+* https://stackoverflow.com/questions/28651079/pandas-unstack-problems-valueerror-index-contains-duplicate-entries-cannot-re
