@@ -59,3 +59,7 @@ Napoleon march
 Data Cleaning:
 * https://stackoverflow.com/questions/28651079/pandas-unstack-problems-valueerror-index-contains-duplicate-entries-cannot-re
 * http://www.datasciencemadesimple.com/reshape-long-wide-pandas-python-pivot-function/
+* https://www.datacamp.com/community/tutorials/pandas-multi-index
+* https://stackoverflow.com/questions/13295735/how-can-i-replace-all-the-nan-values-with-zeros-in-a-column-of-a-pandas-datafra
+* https://stackoverflow.com/questions/20110170/turn-pandas-multi-index-into-column
+* https://stackoverflow.com/questions/36537945/reshape-wide-to-long-in-pandas
