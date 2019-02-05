@@ -12,7 +12,7 @@ https://stats.stackexchange.com/questions/95797/how-to-split-the-dataset-for-cro
 
 https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-on-values-in-a-column-in-pandas/46165056#46165056
 
-
+https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-columns
 https://stackoverflow.com/questions/13996302/python-rolling-functions-for-groupby-object
 https://stackoverflow.com/questions/13872533/plot-different-dataframes-in-the-same-figure
 https://stackoverflow.com/questions/51711306/filter-group-by-and-count-in-pandas
