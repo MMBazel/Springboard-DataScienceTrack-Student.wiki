@@ -63,3 +63,4 @@ Data Cleaning:
 * https://stackoverflow.com/questions/13295735/how-can-i-replace-all-the-nan-values-with-zeros-in-a-column-of-a-pandas-datafra
 * https://stackoverflow.com/questions/20110170/turn-pandas-multi-index-into-column
 * https://stackoverflow.com/questions/36537945/reshape-wide-to-long-in-pandas
+* https://stackoverflow.com/questions/45352909/pandas-indexingerror-unalignable-boolean-series-provided-as-indexer
