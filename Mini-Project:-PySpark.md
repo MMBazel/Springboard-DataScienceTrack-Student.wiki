@@ -7,5 +7,6 @@
 * https://www.kaggle.com/tekrei/apache-spark-gbtclassifier-with-cv
 * https://towardsdatascience.com/hyperparameters-part-ii-random-search-on-spark-77667e68b606
 * https://stackoverflow.com/questions/39529012/pyspark-get-all-parameters-of-models-created-with-paramgridbuilder
-https://spark.apache.org/docs/2.2.0/api/python/_modules/pyspark/mllib/evaluation.html
-https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
+* https://spark.apache.org/docs/2.2.0/api/python/_modules/pyspark/mllib/evaluation.html
+* https://spark.apache.org/docs/2.2.0/mllib-evaluation-metrics.html
+* https://spark.apache.org/docs/2.1.3/api/java/org/apache/spark/ml/classification/GBTClassifier.html
