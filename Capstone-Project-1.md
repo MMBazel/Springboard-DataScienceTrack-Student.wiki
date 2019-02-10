@@ -64,3 +64,10 @@ Data Cleaning:
 * https://stackoverflow.com/questions/20110170/turn-pandas-multi-index-into-column
 * https://stackoverflow.com/questions/36537945/reshape-wide-to-long-in-pandas
 * https://stackoverflow.com/questions/45352909/pandas-indexingerror-unalignable-boolean-series-provided-as-indexer
+
+* https://stackoverflow.com/questions/42477572/sort-values-method-in-pandas
+* https://stackoverflow.com/questions/16958499/sort-pandas-dataframe-and-print-highest-n-values
+* http://pandas.pydata.org/pandas-docs/version/0.17/generated/pandas.DataFrame.sort.html
+* https://stackoverflow.com/questions/19523277/renaming-column-names-in-pandas-groupby-function
+* https://stackoverflow.com/questions/47138271/how-to-create-a-stacked-bar-chart-for-my-dataframe-using-seaborn
+* https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.pivot_table.html
