@@ -18,3 +18,4 @@ Explanation of Stages:
 * https://dataplatform.cloud.ibm.com/analytics/notebooks/5e4963d9-faea-455d-a7db-ff6302d1d8f5/view?access_token=5d23d36be72dea35ebbde9b4b5f4a16d0053ee898f1ab2ab73cf1301ce9322be
 * https://stackoverflow.com/questions/37021964/pyspark-model-interpretation-from-pipeline-model/38259379
 * https://stackoverflow.com/questions/38664620/any-way-to-access-methods-from-individual-stages-in-pyspark-pipelinemodel
+* Question 8 help: https://dscareercommunity.springboard.com/t/y7rdp0
