@@ -71,3 +71,12 @@ Data Cleaning:
 * https://stackoverflow.com/questions/19523277/renaming-column-names-in-pandas-groupby-function
 * https://stackoverflow.com/questions/47138271/how-to-create-a-stacked-bar-chart-for-my-dataframe-using-seaborn
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.pivot_table.html
+
+
+* For figuring out how to optimize logistic regression model:
+https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-learn-part-1-425142e01af5
+
+
+*For explaining LogisticRegression vs LogisticRegressionCV: https://stackoverflow.com/questions/46507606/what-does-the-cv-stand-for-in-sklearn-linear-model-logisticregressioncv
+
+* Hyperparameter tuning on random forests: https://towardsdatascience.com/hyperparameter-tuning-the-random-forest-in-python-using-scikit-learn-28d2aa77dd74
