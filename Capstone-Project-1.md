@@ -81,3 +81,4 @@ https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-lear
 
 * Hyperparameter tuning on random forests: https://towardsdatascience.com/hyperparameter-tuning-the-random-forest-in-python-using-scikit-learn-28d2aa77dd74
 
+* XGBoost Hyperparameter tuning: https://www.kaggle.com/tilii7/hyperparameter-grid-search-with-xgboost
