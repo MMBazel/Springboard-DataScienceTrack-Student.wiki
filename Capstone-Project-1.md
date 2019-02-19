@@ -103,3 +103,15 @@ https://stackoverflow.com/questions/23199796/detect-and-exclude-outliers-in-pand
 
 
 ***
+
+
+
+## Exploratory Analysis:
+
+### Compare quantitative data between groups
+
+* Compare means between two different groups: 
+
+### Compare categorical distributions between groups (Chi square) 
+
+* Compare categorical distributions:
