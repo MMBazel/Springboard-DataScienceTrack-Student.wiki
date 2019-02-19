@@ -75,7 +75,7 @@ https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-colu
 * For figuring out how to optimize logistic regression model:
 https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-learn-part-1-425142e01af5
 
-*For explaining LogisticRegression vs LogisticRegressionCV: https://stackoverflow.com/questions/46507606/what-does-the-cv-stand-for-in-sklearn-linear-model-logisticregressioncv
+* For explaining LogisticRegression vs LogisticRegressionCV: https://stackoverflow.com/questions/46507606/what-does-the-cv-stand-for-in-sklearn-linear-model-logisticregressioncv
 
 * Hyperparameter tuning on random forests: https://towardsdatascience.com/hyperparameter-tuning-the-random-forest-in-python-using-scikit-learn-28d2aa77dd74
 
