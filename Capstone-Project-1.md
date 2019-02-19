@@ -1,40 +1,13 @@
-[How To Add a New Column to Using a Dictionary in Pandas Data Frame ?: Pandas Tutorial](http://cmdlinetips.com/2018/01/how-to-add-a-new-column-to-using-a-dictionary-in-pandas-data-frame/)
 
-https://stackoverflow.com/questions/13445241/replacing-blank-values-white-space-with-nan-in-pandas
-
-https://stackoverflow.com/questions/37840812/pandas-subtracting-two-date-columns-and-the-result-being-an-integer
-
-https://www.dataquest.io/blog/regular-expressions-data-scientists/
-
-https://python-graph-gallery.com/all-charts/
-
-https://stats.stackexchange.com/questions/95797/how-to-split-the-dataset-for-cross-validation-learning-curve-and-final-evaluat
-
-https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-on-values-in-a-column-in-pandas/46165056#46165056
-
-https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-columns
-https://stackoverflow.com/questions/13996302/python-rolling-functions-for-groupby-object
-https://stackoverflow.com/questions/13872533/plot-different-dataframes-in-the-same-figure
-https://stackoverflow.com/questions/51711306/filter-group-by-and-count-in-pandas
-https://pandas.pydata.org/pandas-docs/stable/reshaping.html
-https://stackoverflow.com/questions/26646191/pandas-groupby-month-and-year
-
-
-https://stackoverflow.com/questions/23891575/how-to-merge-two-dataframes-side-by-side
-
-https://seaborn.pydata.org/examples/wide_data_lineplot.html
-
-***
-
-
-===> Really good tutorial on how to build a logistic regression model:
+##  Logistic Regression
+ Really good tutorial on how to build a logistic regression model:
 https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
 https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-columns
 
 ***
 
 
-====> Random Forest
+##  Random Forest
 * https://towardsdatascience.com/random-forest-in-python-24d0893d51c0
 * https://www.datacamp.com/community/tutorials/random-forests-classifier-python
 * https://stackabuse.com/random-forest-algorithm-with-python-and-scikit-learn/
@@ -44,7 +17,7 @@ https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-colu
 
 ***
 
-====> Boosted
+##  Boosted
 * https://www.analyticsvidhya.com/blog/2016/02/complete-guide-parameter-tuning-gradient-boosting-gbm-python/
 * https://nycdatascience.com/blog/meetup/featured-talk-1-kaggle-data-scientist-owen-zhang/
 * https://datascienceplus.com/extreme-gradient-boosting-with-python/
@@ -58,7 +31,7 @@ https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-colu
 
 ***
 
-Napoleon march
+## Napoleon march
 * https://robots.thoughtbot.com/analyzing-minards-visualization-of-napoleons-1812-march
 * https://blog.ouseful.info/2017/11/28/quick-round-up-visualising-flows-using-network-and-sankey-diagrams-in-python-and-r/
 * https://plotlyblog.tumblr.com/post/120532468127/how-to-analyze-data-seven-modern-remakes-of-the
@@ -66,7 +39,7 @@ Napoleon march
 
 ***
 
-Data Cleaning:
+## Data Cleaning:
 * https://stackoverflow.com/questions/28651079/pandas-unstack-problems-valueerror-index-contains-duplicate-entries-cannot-re
 * http://www.datasciencemadesimple.com/reshape-long-wide-pandas-python-pivot-function/
 * https://www.datacamp.com/community/tutorials/pandas-multi-index
@@ -74,21 +47,33 @@ Data Cleaning:
 * https://stackoverflow.com/questions/20110170/turn-pandas-multi-index-into-column
 * https://stackoverflow.com/questions/36537945/reshape-wide-to-long-in-pandas
 * https://stackoverflow.com/questions/45352909/pandas-indexingerror-unalignable-boolean-series-provided-as-indexer
-
 * https://stackoverflow.com/questions/42477572/sort-values-method-in-pandas
 * https://stackoverflow.com/questions/16958499/sort-pandas-dataframe-and-print-highest-n-values
 * http://pandas.pydata.org/pandas-docs/version/0.17/generated/pandas.DataFrame.sort.html
 * https://stackoverflow.com/questions/19523277/renaming-column-names-in-pandas-groupby-function
 * https://stackoverflow.com/questions/47138271/how-to-create-a-stacked-bar-chart-for-my-dataframe-using-seaborn
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.pivot_table.html
-
+* [How To Add a New Column to Using a Dictionary in Pandas Data Frame ?: Pandas Tutorial](http://cmdlinetips.com/2018/01/how-to-add-a-new-column-to-using-a-dictionary-in-pandas-data-frame/)
+* https://stackoverflow.com/questions/13445241/replacing-blank-values-white-space-with-nan-in-pandas
+* https://stackoverflow.com/questions/37840812/pandas-subtracting-two-date-columns-and-the-result-being-an-integer
+* https://www.dataquest.io/blog/regular-expressions-data-scientists/
+* https://python-graph-gallery.com/all-charts/
+* https://stats.stackexchange.com/questions/95797/how-to-split-the-dataset-for-cross-validation-learning-curve-and-final-evaluat
+* https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-on-values-in-a-column-in-pandas/46165056#46165056
+* https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-columns
+* https://stackoverflow.com/questions/13996302/python-rolling-functions-for-groupby-object
+* https://stackoverflow.com/questions/13872533/plot-different-dataframes-in-the-same-figure
+* https://stackoverflow.com/questions/51711306/filter-group-by-and-count-in-pandas
+* https://pandas.pydata.org/pandas-docs/stable/reshaping.html
+* https://stackoverflow.com/questions/26646191/pandas-groupby-month-and-year
+* https://stackoverflow.com/questions/23891575/how-to-merge-two-dataframes-side-by-side
+* https://seaborn.pydata.org/examples/wide_data_lineplot.html
 
 ***
-
+## Hyperparameter Tuning
 
 * For figuring out how to optimize logistic regression model:
 https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-learn-part-1-425142e01af5
-
 
 *For explaining LogisticRegression vs LogisticRegressionCV: https://stackoverflow.com/questions/46507606/what-does-the-cv-stand-for-in-sklearn-linear-model-logisticregressioncv
 
@@ -96,11 +81,7 @@ https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-lear
 
 * XGBoost Hyperparameter tuning: https://www.kaggle.com/tilii7/hyperparameter-grid-search-with-xgboost
 
-
-
-https://stackoverflow.com/questions/23199796/detect-and-exclude-outliers-in-pandas-data-frame
-
-
+* https://stackoverflow.com/questions/23199796/detect-and-exclude-outliers-in-pandas-data-frame
 
 ***
 
