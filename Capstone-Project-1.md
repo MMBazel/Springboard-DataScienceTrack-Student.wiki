@@ -24,10 +24,14 @@ https://stackoverflow.com/questions/23891575/how-to-merge-two-dataframes-side-by
 
 https://seaborn.pydata.org/examples/wide_data_lineplot.html
 
+***
+
 
 ===> Really good tutorial on how to build a logistic regression model:
 https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
 https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-columns
+
+***
 
 
 ====> Random Forest
@@ -37,6 +41,8 @@ https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-colu
 * https://machinelearningmastery.com/implement-random-forest-scratch-python/
 * https://en.wikipedia.org/wiki/Random_forest
 
+
+***
 
 ====> Boosted
 * https://www.analyticsvidhya.com/blog/2016/02/complete-guide-parameter-tuning-gradient-boosting-gbm-python/
@@ -50,11 +56,15 @@ https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-colu
 
 * https://scikit-learn.org/stable/auto_examples/model_selection/plot_roc.html#sphx-glr-auto-examples-model-selection-plot-roc-py
 
+***
+
 Napoleon march
 * https://robots.thoughtbot.com/analyzing-minards-visualization-of-napoleons-1812-march
 * https://blog.ouseful.info/2017/11/28/quick-round-up-visualising-flows-using-network-and-sankey-diagrams-in-python-and-r/
 * https://plotlyblog.tumblr.com/post/120532468127/how-to-analyze-data-seven-modern-remakes-of-the
 
+
+***
 
 Data Cleaning:
 * https://stackoverflow.com/questions/28651079/pandas-unstack-problems-valueerror-index-contains-duplicate-entries-cannot-re
@@ -73,6 +83,9 @@ Data Cleaning:
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.pivot_table.html
 
 
+***
+
+
 * For figuring out how to optimize logistic regression model:
 https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-learn-part-1-425142e01af5
 
@@ -86,3 +99,7 @@ https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-lear
 
 
 https://stackoverflow.com/questions/23199796/detect-and-exclude-outliers-in-pandas-data-frame
+
+
+
+***
