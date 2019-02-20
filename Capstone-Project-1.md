@@ -88,6 +88,12 @@ https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-lear
 
 
 ## Exploratory Analysis:
+### General Resources:
+
+* Population MOdel vs Randomization Approach:
+
+* https://stats.stackexchange.com/questions/13607/can-non-random-samples-be-analyzed-using-standard-statistical-tests
+
 
 ### Compare quantitative data between groups
 
@@ -96,3 +102,14 @@ https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-lear
 ### Compare categorical distributions between groups (Chi square) 
 
 * Compare categorical distributions:
+
+Chi Square Tests Population Model:
+https://stattrek.com/chi-square-test/independence.aspx
+https://stattrek.com/chi-square-test/homogeneity.aspx
+https://stattrek.com/chi-square-test/goodness-of-fit.aspx
+
+
+Permutation Test for Heterogeneity of Categorical Variables:
+* https://www.stat-d.si/mz/mz4.1/arboretti.pdf
+* http://old.sis-statistica.org/files/pdf/atti/Spontanee%202006_165-168.pdf
+
