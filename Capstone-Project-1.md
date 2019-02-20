@@ -104,9 +104,9 @@ https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-lear
 * Compare categorical distributions:
 
 Chi Square Tests Population Model:
-https://stattrek.com/chi-square-test/independence.aspx
-https://stattrek.com/chi-square-test/homogeneity.aspx
-https://stattrek.com/chi-square-test/goodness-of-fit.aspx
+* https://stattrek.com/chi-square-test/independence.aspx
+* https://stattrek.com/chi-square-test/homogeneity.aspx
+* https://stattrek.com/chi-square-test/goodness-of-fit.aspx
 
 
 Permutation Test for Heterogeneity of Categorical Variables:
