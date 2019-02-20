@@ -113,3 +113,8 @@ Permutation Test for Heterogeneity of Categorical Variables:
 * https://www.stat-d.si/mz/mz4.1/arboretti.pdf
 * http://old.sis-statistica.org/files/pdf/atti/Spontanee%202006_165-168.pdf
 
+Read later:
+* https://jasonkerwin.com/nonparibus/2017/09/25/randomization-inference-vs-bootstrapping-p-values/
+* ECDF vs CDF: https://stats.stackexchange.com/questions/239937/empirical-cdf-vs-cdf
+* Intuitive Explanation of Random Variable: https://stats.stackexchange.com/questions/95993/can-anyone-clarify-the-concept-of-a-sum-of-random-variables
+* When to use a CDF vs an ECDF: https://stats.stackexchange.com/questions/4810/how-to-use-cdf-and-pdf-statistics-for-analysis
