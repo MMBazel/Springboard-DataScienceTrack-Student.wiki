@@ -115,6 +115,10 @@ https://towardsdatascience.com/logistic-regression-model-tuning-with-scikit-lear
 
 * Compare means between two different groups: 
 
+* https://lagunita.stanford.edu/courses/HumanitiesSciences/StatLearning/Winter2016/courseware/9956347366744e1cac95f513e9235f9f/045a39ba8c7749498408cf65706be51f/?activate_block_id=i4x%3A%2F%2FHumanitiesSciences%2FStatLearning%2Fsequential%2F045a39ba8c7749498408cf65706be51f
+* https://lagunita.stanford.edu/courses/Engineering/CS101/Summer2014/about
+
+
 ### Compare categorical distributions between groups (Chi square) 
 
 * Compare categorical distributions:
@@ -135,4 +139,23 @@ Read later:
 * Intuitive Explanation of Random Variable: https://stats.stackexchange.com/questions/95993/can-anyone-clarify-the-concept-of-a-sum-of-random-variables
 * When to use a CDF vs an ECDF: https://stats.stackexchange.com/questions/4810/how-to-use-cdf-and-pdf-statistics-for-analysis
 *http://www-bcf.usc.edu/~gareth/ISL/ISLR%20Seventh%20Printing.pdf
-*
+
+***
+
+Bootstrap/Randomization Read Later:
+* https://jasonkerwin.com/nonparibus/2017/09/25/randomization-inference-vs-bootstrapping-p-values/
+* http://www.statisticsteacher.org/2018/03/15/model-t-or-a-newer-randomization/
+* Definitely Read this one: http://evolution.gs.washington.edu/gs560/2011/lecture8.pdf
+* And this one: http://www.cs.cornell.edu/courses/cs1380/2018sp/textbook/chapters/16/3/causality.html
+* http://www.cs.cornell.edu/courses/cs1380/2018sp/textbook/chapters/11/2/bootstrap.html
+* Love this: https://stats.stackexchange.com/questions/13607/can-non-random-samples-be-analyzed-using-standard-statistical-tests
+
+***
+
+Categorical Read Later:
+* https://in.sagepub.com/sites/default/files/upm-binaries/67534_Gau_Chapter_10.pdf
+* https://web.stanford.edu/class/psych10/schedule/P10_W7L1
+* http://www.open.ac.uk/socialsciences/spsstutorial/files/tutorials/chi-square.pdf
+* Looks interesting: https://machinelearningmastery.com/chi-squared-test-for-machine-learning/
+* This too: http://www.math.montana.edu/courses/s217/documents/_book/chapter5.html
+ 
