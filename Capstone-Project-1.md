@@ -29,6 +29,14 @@
 * https://seaborn.pydata.org/examples/wide_data_lineplot.html
 * https://stackoverflow.com/questions/9452775/converting-numpy-dtypes-to-native-python-types
 
+
+***
+
+## Graphs
+
+* https://stackoverflow.com/questions/48786906/cannot-make-seaborn-violin-plot-horizontal-python3-x
+
+
 ***
 
 ##  Logistic Regression
