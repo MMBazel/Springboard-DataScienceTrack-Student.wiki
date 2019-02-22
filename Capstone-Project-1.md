@@ -35,6 +35,7 @@
 ## Graphs
 
 * https://stackoverflow.com/questions/48786906/cannot-make-seaborn-violin-plot-horizontal-python3-x
+* https://datascience.stackexchange.com/questions/22062/is-this-a-bug-in-seaborn
 
 
 ***
