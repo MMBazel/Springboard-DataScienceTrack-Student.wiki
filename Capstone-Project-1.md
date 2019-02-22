@@ -28,6 +28,9 @@
 * https://stackoverflow.com/questions/23891575/how-to-merge-two-dataframes-side-by-side
 * https://seaborn.pydata.org/examples/wide_data_lineplot.html
 * https://stackoverflow.com/questions/9452775/converting-numpy-dtypes-to-native-python-types
+* https://stackoverflow.com/questions/13730468/from-nd-to-1d-arrays
+* https://stackoverflow.com/questions/43664994/numpy-random-choice-vs-random-choice
+* https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html
 
 
 ***
@@ -36,6 +39,7 @@
 
 * https://stackoverflow.com/questions/48786906/cannot-make-seaborn-violin-plot-horizontal-python3-x
 * https://datascience.stackexchange.com/questions/22062/is-this-a-bug-in-seaborn
+https://stackoverflow.com/questions/6871201/plot-two-histograms-at-the-same-time-with-matplotlib
 
 
 ***
@@ -44,6 +48,7 @@
  Really good tutorial on how to build a logistic regression model:
 https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
 https://stackoverflow.com/questions/14745022/how-to-split-a-column-into-two-columns
+
 
 ***
 
@@ -129,3 +134,5 @@ Read later:
 * ECDF vs CDF: https://stats.stackexchange.com/questions/239937/empirical-cdf-vs-cdf
 * Intuitive Explanation of Random Variable: https://stats.stackexchange.com/questions/95993/can-anyone-clarify-the-concept-of-a-sum-of-random-variables
 * When to use a CDF vs an ECDF: https://stats.stackexchange.com/questions/4810/how-to-use-cdf-and-pdf-statistics-for-analysis
+*http://www-bcf.usc.edu/~gareth/ISL/ISLR%20Seventh%20Printing.pdf
+*
