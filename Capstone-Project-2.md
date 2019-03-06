@@ -71,3 +71,19 @@ https://callminer.com/blog/leveraging-natural-language-processing-to-its-fullest
 Chatbots:
 * https://chatbotslife.com/ultimate-guide-to-leveraging-nlp-machine-learning-for-you-chatbot-531ff2dd870c
 * https://chatbotslife.com/ultimate-guide-to-leveraging-nlp-machine-learning-for-you-chatbot-531ff2dd870c
+
+
+
+
+
+
+
+***
+
+
+Resources:
+
+https://github.com/MMBazel/springboard-program/blob/master/capstone1/Project%20Documents/BazeleyMikiko_Capstone1_Springboard_2019March.pdf
+
+https://en.wikipedia.org/wiki/Lemma_(morphology)
+
