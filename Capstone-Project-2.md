@@ -90,3 +90,5 @@ https://en.wikipedia.org/wiki/Lemma_(morphology)
 Model Interpretability:
 
 https://twitter.com/srikanth_vikas/status/1092585613314772992
+
+https://stackoverflow.com/questions/10401076/difference-between-constituency-parser-and-dependency-parser
