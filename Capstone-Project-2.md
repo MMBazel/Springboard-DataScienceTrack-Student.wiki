@@ -83,7 +83,7 @@ Chatbots:
 
 Resources:
 
-https://github.com/MMBazel/springboard-program/blob/master/capstone1/Project%20Documents/BazeleyMikiko_Capstone1_Springboard_2019March.pdf
+https://courses.lumenlearning.com/boundless-psychology/chapter/introduction-to-language/
 
 https://en.wikipedia.org/wiki/Lemma_(morphology)
 
