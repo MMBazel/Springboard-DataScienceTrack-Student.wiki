@@ -92,3 +92,6 @@ Model Interpretability:
 * https://en.wikipedia.org/wiki/Parse_tree
 
 * https://en.wikipedia.org/wiki/Phrase_structure_grammar
+
+* https://realpython.com/python-web-scraping-practical-introduction/
+* https://realpython.com/modern-web-automation-with-python-and-selenium/
