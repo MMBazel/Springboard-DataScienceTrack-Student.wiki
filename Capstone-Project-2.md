@@ -95,3 +95,4 @@ Model Interpretability:
 
 * https://realpython.com/python-web-scraping-practical-introduction/
 * https://realpython.com/modern-web-automation-with-python-and-selenium/
+* https://nycdatascience.com/blog/student-works/web-scraping/scraping-gofundme/
