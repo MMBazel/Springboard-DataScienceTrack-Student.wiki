@@ -96,3 +96,6 @@ Model Interpretability:
 * https://realpython.com/python-web-scraping-practical-introduction/
 * https://realpython.com/modern-web-automation-with-python-and-selenium/
 * https://nycdatascience.com/blog/student-works/web-scraping/scraping-gofundme/
+
+
+* https://stackoverflow.com/questions/33503993/read-in-all-csv-files-from-a-directory-using-python
