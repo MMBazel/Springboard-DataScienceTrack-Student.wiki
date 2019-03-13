@@ -159,3 +159,7 @@ Categorical Read Later:
 * Looks interesting: https://machinelearningmastery.com/chi-squared-test-for-machine-learning/
 * This too: http://www.math.montana.edu/courses/s217/documents/_book/chapter5.html
  
+
+Interpretability:
+
+https://www.kaggle.com/learn/machine-learning-explainability
