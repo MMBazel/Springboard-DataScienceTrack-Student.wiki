@@ -18,7 +18,7 @@ Interpretable Machine Learning:
 
 * Logistic Regression Model: http://blog.yhat.com/posts/logistic-regression-python-rodeo.html
 
-*Another Log Regression but Using Heatmap: http://www.data-mania.com/blog/logistic-regression-example-in-python/
+* Another Log Regression but Using Heatmap: http://www.data-mania.com/blog/logistic-regression-example-in-python/
 
 * Strings as features: https://datascience.stackexchange.com/questions/5226/strings-as-features-in-decision-tree-random-forest 
 
@@ -28,6 +28,7 @@ Interpretable Machine Learning:
 
 * Pandas - Get Dummies: https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.get_dummies.html
 
+* Partial Dependence Plot: https://christophm.github.io/interpretable-ml-book/pdp.html
 
 
 *** 
