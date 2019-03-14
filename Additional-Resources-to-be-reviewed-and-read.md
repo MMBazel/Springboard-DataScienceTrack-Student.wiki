@@ -12,6 +12,9 @@ Docker:
 https://towardsdatascience.com/learn-enough-docker-to-be-useful-b7ba70caeb4b
 
 
+Interpretable Machine Learning:
+* https://christophm.github.io/interpretable-ml-book/
+
 
 * Logistic Regression Model: http://blog.yhat.com/posts/logistic-regression-python-rodeo.html
 
