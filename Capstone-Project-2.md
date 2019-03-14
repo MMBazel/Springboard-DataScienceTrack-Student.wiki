@@ -99,3 +99,16 @@ Model Interpretability:
 
 
 * https://stackoverflow.com/questions/33503993/read-in-all-csv-files-from-a-directory-using-python
+
+
+***
+Reading in a bunch of files + OS Walk: 
+* https://docs.python.org/3/library/os.html
+* https://automatetheboringstuff.com/chapter8/
+* https://stackoverflow.com/questions/14183930/os-walk-get-directory-names
+* https://stackoverflow.com/questions/16597265/appending-to-an-empty-data-frame-in-pandas
+* https://www.pythonforbeginners.com/concatenation/string-concatenation-and-formatting-in-python
+* https://stackoverflow.com/questions/28799353/python-giving-filenotfounderror-for-file-name-returned-by-os-listdir
+* https://realpython.com/python-csv/
+* https://stackoverflow.com/questions/43981725/data-argument-cant-be-an-iterator?rq=1
+
