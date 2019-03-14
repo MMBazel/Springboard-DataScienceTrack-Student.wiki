@@ -17,8 +17,13 @@ https://towardsdatascience.com/learn-enough-docker-to-be-useful-b7ba70caeb4b
 
 *Another Log Regression but Using Heatmap: http://www.data-mania.com/blog/logistic-regression-example-in-python/
 
+* Strings as features: https://datascience.stackexchange.com/questions/5226/strings-as-features-in-decision-tree-random-forest 
 
-Pandas - Get Dummies: https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.get_dummies.html
+* LabelEncoder vs. Dictionary Vectorizer: https://stackoverflow.com/questions/33976845/using-categorical-data-as-features-in-sklean-logisticregression
+
+* Why NA indicator instead of value imputation? : https://stats.stackexchange.com/questions/28860/why-adding-an-na-indicator-column-instead-of-value-imputation-for-randomforest
+
+* Pandas - Get Dummies: https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.get_dummies.html
 
 
 
@@ -30,9 +35,13 @@ Pandas - Get Dummies: https://pandas.pydata.org/pandas-docs/stable/reference/api
 * * https://www.analyticsvidhya.com/blog/2015/11/easy-methods-deal-categorical-variables-predictive-modeling/
 * * https://www.kdnuggets.com/2015/12/beyond-one-hot-exploration-categorical-variables.html
 * * https://machinelearningmastery.com/how-to-one-hot-encode-sequence-data-in-python/
+* * https://medium.com/hugo-ferreiras-blog/dealing-with-categorical-features-in-machine-learning-1bb70f07262d
+* * https://hackernoon.com/my-self-created-ai-masters-degree-ddc7aae92d0e 
+* * Feature Hashing: https://blog.myyellowroad.com/using-categorical-data-in-machine-learning-with-python-from-dummy-variables-to-deep-category-66041f734512 
+* * Encoding & PySpark: https://www.datacamp.com/community/tutorials/categorical-data
+
+> Label Encoder, 1 Hot Encoding, Scaling on Continuous features, Imputation w/ flags, Using frequency or response rate to combine levels, Find & Replace, Using CategoryEncoders package for the library
 
 
-> Label Encoder, 1 Hot Encoding, Scaling on Continuous features, Imputation w/ flags, Using frequency or response rate to combine levels, Find & Replace
 
-
-
+https://hackernoon.com/my-self-created-ai-masters-degree-ddc7aae92d0e
