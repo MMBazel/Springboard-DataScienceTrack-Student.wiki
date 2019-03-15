@@ -112,3 +112,23 @@ Reading in a bunch of files + OS Walk:
 * https://realpython.com/python-csv/
 * https://stackoverflow.com/questions/43981725/data-argument-cant-be-an-iterator?rq=1
 
+
+Similar Kickstarter Projects:
+
+* https://stanford.edu/~kartiks2/kickstarter.pdf
+* https://stanford.edu/~kartiks2/kickstarter.pdf
+* https://towardsdatascience.com/should-i-use-kickstarter-to-fund-my-idea-2a56b40c9d44
+* https://nlp.stanford.edu/courses/cs224n/2015/reports/19.pdf
+
+
+DataFrames.plot()
+
+* https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.html
+* https://stackoverflow.com/questions/21654635/scatter-plots-in-pandas-pyplot-how-to-plot-by-category
+* https://matplotlib.org/api/_as_gen/matplotlib.pyplot.plot.html
+* https://stackoverflow.com/questions/21654635/scatter-plots-in-pandas-pyplot-how-to-plot-by-category
+* https://stackoverflow.com/questions/25830588/r-lattice-like-plots-with-python-pandas-and-matplotlib
+* http://seaborn.pydata.org/tutorial/axis_grids.html
+* https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.pivot_table.html
+* https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.hist.html
+* https://www.shanelynn.ie/select-pandas-dataframe-rows-and-columns-using-iloc-loc-and-ix/
