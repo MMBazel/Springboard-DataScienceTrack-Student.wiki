@@ -162,4 +162,10 @@ Categorical Read Later:
 
 Interpretability:
 
-https://www.kaggle.com/learn/machine-learning-explainability
+* https://www.kaggle.com/learn/machine-learning-explainability
+* https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.partial_dependence.plot_partial_dependence.html#sklearn.ensemble.partial_dependence.plot_partial_dependence
+* https://scikit-learn.org/stable/auto_examples/ensemble/plot_partial_dependence.html
+* https://www.kaggle.com/dansbecker/xgboost
+* https://www.kaggle.com/dansbecker/partial-dependence-plots
+* Pairgrid: http://seaborn.pydata.org/tutorial/axis_grids.html
+
