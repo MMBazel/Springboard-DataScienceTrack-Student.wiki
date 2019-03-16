@@ -132,3 +132,7 @@ DataFrames.plot()
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.pivot_table.html
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.hist.html
 * https://www.shanelynn.ie/select-pandas-dataframe-rows-and-columns-using-iloc-loc-and-ix/
+
+
+Subset rows based on column conditions:
+https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-on-values-in-a-column-in-pandas
