@@ -136,3 +136,17 @@ DataFrames.plot()
 
 Subset rows based on column conditions:
 https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-on-values-in-a-column-in-pandas
+
+https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.Series.str.contains.html
+https://stackoverflow.com/questions/15235703/typeerror-unsupported-operand-types-for-str-and-str
+https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.Series.str.contains.html
+https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.loc.html
+https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html
+https://pythonprogramming.net/concatenate-append-data-analysis-python-pandas-tutorial/
+https://stackoverflow.com/questions/47074958/python-function-partial-string-match
+https://stackoverflow.com/questions/10406130/check-if-something-is-not-in-a-list-in-python
+https://stackoverflow.com/questions/20968823/in-python-iterate-over-each-string-in-a-list
+https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-on-values-in-a-column-in-pandas
+https://stackoverflow.com/questions/3437059/does-python-have-a-string-contains-substring-method
+https://stackoverflow.com/questions/37527401/pandas-append-column-based-on-unique-subset-of-column-values
+https://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.append.html
