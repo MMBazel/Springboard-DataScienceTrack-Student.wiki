@@ -153,3 +153,6 @@ Subset rows based on column conditions:
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.Series.str.contains.html
 * https://www.afternerd.com/blog/python-string-contains/
 * http://seaborn.pydata.org/tutorial/axis_grids.html
+
+
+https://en.wikipedia.org/wiki/Hierarchical_clustering#Divisive_clustering
