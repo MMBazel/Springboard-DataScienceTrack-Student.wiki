@@ -156,3 +156,8 @@ Subset rows based on column conditions:
 
 
 https://en.wikipedia.org/wiki/Hierarchical_clustering#Divisive_clustering
+
+
+NLP:
+* https://stackoverflow.com/questions/38287772/cbow-v-s-skip-gram-why-invert-context-and-target-words
+* https://www.quora.com/What-are-the-continuous-bag-of-words-and-skip-gram-architectures
