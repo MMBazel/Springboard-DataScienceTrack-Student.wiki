@@ -53,3 +53,7 @@ https://hackernoon.com/my-self-created-ai-masters-degree-ddc7aae92d0e
 
 Advanced Pipelines tutorial:
 * https://www.kaggle.com/aashita/advanced-pipelines-tutorial
+
+
+
+https://twitter.com/srikanth_vikas/status/1092585613314772992
