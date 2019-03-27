@@ -56,4 +56,16 @@ Advanced Pipelines tutorial:
 
 
 
-https://twitter.com/srikanth_vikas/status/1092585613314772992
+Rajiv Shah Video: https://twitter.com/srikanth_vikas/status/1092585613314772992
+
+
+***
+
+
+Tableau:
+* https://onlinehelp.tableau.com/current/pro/desktop/en-us/calculations_aggregation.htm
+* https://onlinehelp.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_understand_types.htm
+* https://www.tableau.com/learn/whitepapers/understanding-lod-expressions?signin=97b791a958d58e65907012e6cc1672a6
+* https://onlinehelp.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_lod_overview.htm
+* https://community.tableau.com/thread/141667
+* https://kb.tableau.com/articles/howto/sorting-segments-within-stacked-bars-by-value
