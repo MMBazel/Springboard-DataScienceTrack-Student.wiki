@@ -1,6 +1,7 @@
 Resources:
 
 * https://www.quora.com/What-are-some-ways-to-prepare-for-a-data-challenge-with-a-Silicon-Valley-tech-company-How-do-I-make-sure-I-have-sufficient-fluency-with-data-munging-and-ML-in-Python
+* https://www.thisismetis.com/blog/2018-rewind-most-read-blogs-of-the-year
 * https://www.thisismetis.com/blog/cracking-the-take-home-coding-exercise
 * https://www.springboard.com/blog/data-science-interviews-lessons/
 * https://www.springboard.com/blog/data-science-interview-questions/
