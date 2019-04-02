@@ -1,3 +1,9 @@
+Free books!:
+* https://openstax.org/subjects
+* https://www.openintro.org/stat/
+
+
+
 Visualization:
 https://towardsdatascience.com/february-edition-data-visualization-ee524ca64416
 
