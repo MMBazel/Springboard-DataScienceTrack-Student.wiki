@@ -1,5 +1,6 @@
 Resources:
 
+* https://www.quora.com/What-are-some-ways-to-prepare-for-a-data-challenge-with-a-Silicon-Valley-tech-company-How-do-I-make-sure-I-have-sufficient-fluency-with-data-munging-and-ML-in-Python
 * https://www.thisismetis.com/blog/cracking-the-take-home-coding-exercise
 * https://www.springboard.com/blog/data-science-interviews-lessons/
 * https://www.springboard.com/blog/data-science-interview-questions/
@@ -10,3 +11,11 @@ https://medium.com/@AirbnbCandidateJourney/leveling-the-playing-field-an-overvie
 http://thedataist.com/adventures-and-misadventures-in-data-science-interviews/
 * https://ryanpmccaffrey.github.io/2017-04-02-Uber-Data-Challenge/
 * https://towardsdatascience.com/the-big-list-of-ds-ml-interview-resources-2db4f651bd63
+* https://datamasked.com/
+* https://www.quora.com/How-do-I-get-a-job-as-a-data-scientist-if-I-have-no-prior-experience-It-seems-like-Kaggle-is-either-meaningless-or-an-ineffective-route-to-becoming-a-data-scientist-I-was-also-told-there-is-no-point-in-putting-up-my-code-on-GitHub
+* https://www.quora.com/What-are-the-most-common-mistakes-made-by-aspiring-data-scientists
+* https://www.quora.com/What-are-the-golden-rules-of-interviewing-for-a-data-science-job
+* https://www.quora.com/What-are-tips-for-data-science-interviews-1
+* https://www.quora.com/What-kind-of-portfolio-should-an-entry-level-data-scientist-have
+
+
