@@ -18,6 +18,7 @@ Resources:
 * https://www.quora.com/What-are-the-golden-rules-of-interviewing-for-a-data-science-job
 * https://www.quora.com/What-are-tips-for-data-science-interviews-1
 * https://www.quora.com/What-kind-of-portfolio-should-an-entry-level-data-scientist-have
+* https://towardsdatascience.com/building-a-recommendation-system-for-fragrance-5b00de3829da
 
 My checklist:
 
