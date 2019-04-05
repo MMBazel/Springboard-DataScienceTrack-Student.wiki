@@ -179,3 +179,6 @@ Reading in csvs using python:
 * https://www.alexkras.com/how-to-read-csv-file-in-python/ <+ creating tuple which can be easily inserted
 * reading csv into dictionary: https://developer.rhino3d.com/guides/rhinopython/python-csv-file/
 * https://stackabuse.com/reading-and-writing-csv-files-in-python/ <= more about reading csv in as a dictionary
+
+Tutorials involving sql-ite and python:
+* http://www.sqlitetutorial.net/sqlite-python/
