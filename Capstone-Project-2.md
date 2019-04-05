@@ -165,3 +165,11 @@ NLP:
 
 Projects & write-ups to read:
 * https://medium.springboard.com/identifying-duplicate-questions-part-1-problem-description-data-processing-aef5ed66bb2d
+
+
+
+Using Python + Sqlite:
+* https://stackoverflow.com/questions/11769366/why-is-sqlalchemy-insert-with-sqlite-25-times-slower-than-using-sqlite3-directly
+* http://www.rmunn.com/sqlalchemy-tutorial/tutorial.html
+* https://medium.com/@mahmudahsan/how-to-use-python-sqlite3-using-sqlalchemy-158f9c54eb32
+* https://towardsdatascience.com/sqlalchemy-python-tutorial-79a577141a91
