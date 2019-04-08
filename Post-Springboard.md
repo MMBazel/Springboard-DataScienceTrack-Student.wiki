@@ -11,3 +11,13 @@ Learn more and read more:
 > * https://blog.insightdatascience.com/
 > * http://www.experian.com/blogs/news/datatalk/steps-to-become-data-scientist/
 > * https://web.stanford.edu/~jurafsky/slp3/
+
+
+Take more classes from DataCamp:
+* https://www.datacamp.com/courses/analyzing-social-media-data-in-python
+* https://www.datacamp.com/courses/software-engineering-for-data-scientists-in-python
+* https://www.datacamp.com/courses/customer-analytics-ab-testing-in-python
+* https://www.datacamp.com/courses/designing-machine-learning-workflows-in-python
+* https://www.datacamp.com/courses/supply-chain-analytics-in-python
+* https://www.datacamp.com/courses/optimizing-python-code-with-pandas
+* https://www.datacamp.com/courses/extreme-gradient-boosting-with-xgboost
