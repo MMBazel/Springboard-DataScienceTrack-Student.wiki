@@ -1,7 +1,8 @@
-Create way better website/portfolio
+## Create way better website/portfolio
 > * https://brodan.biz/blog/
 
-Learn more and read more:
+## Learn more and read more:
+
 > * https://www.kdnuggets.com/2019/03/another-10-free-must-read-books-for-machine-learning-and-data-science.html
 > * http://blog.aylien.com/12-of-the-best-free-natural-language-processing-and-machine-learning-educational-resources/
 > * http://text-analytics101.rxnlp.com/
@@ -11,9 +12,10 @@ Learn more and read more:
 > * https://blog.insightdatascience.com/
 > * http://www.experian.com/blogs/news/datatalk/steps-to-become-data-scientist/
 > * https://web.stanford.edu/~jurafsky/slp3/
+> * https://tutorials.datasciencedojo.com/building-data-science-products/
 
 
-Take more classes from DataCamp:
+## Take more classes from DataCamp:
 * https://www.datacamp.com/courses/analyzing-social-media-data-in-python
 * https://www.datacamp.com/courses/software-engineering-for-data-scientists-in-python
 * https://www.datacamp.com/courses/customer-analytics-ab-testing-in-python
