@@ -113,12 +113,7 @@ Reading in a bunch of files + OS Walk:
 * https://stackoverflow.com/questions/43981725/data-argument-cant-be-an-iterator?rq=1
 
 
-Similar Kickstarter Projects:
 
-* https://stanford.edu/~kartiks2/kickstarter.pdf
-* https://stanford.edu/~kartiks2/kickstarter.pdf
-* https://towardsdatascience.com/should-i-use-kickstarter-to-fund-my-idea-2a56b40c9d44
-* https://nlp.stanford.edu/courses/cs224n/2015/reports/19.pdf
 
 
 DataFrames.plot()
@@ -184,6 +179,9 @@ Tutorials involving sql-ite and python:
 * http://www.sqlitetutorial.net/sqlite-python/
 
 
+***
+
+
 # NLP 101/Overviews/High-Level Workflows:
 ## Articles:
 
@@ -191,3 +189,14 @@ Tutorials involving sql-ite and python:
 
 ## Videos
 * Text Analytics Series: https://tutorials.datasciencedojo.com/text-analytics-with-r-overview/
+
+
+***
+# Project Examples: 
+
+## Similar Kickstarter Projects:
+
+* https://stanford.edu/~kartiks2/kickstarter.pdf
+* https://stanford.edu/~kartiks2/kickstarter.pdf
+* https://towardsdatascience.com/should-i-use-kickstarter-to-fund-my-idea-2a56b40c9d44
+* https://nlp.stanford.edu/courses/cs224n/2015/reports/19.pdf
