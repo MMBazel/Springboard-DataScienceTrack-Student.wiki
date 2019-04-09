@@ -13,6 +13,7 @@
 > * http://www.experian.com/blogs/news/datatalk/steps-to-become-data-scientist/
 > * https://web.stanford.edu/~jurafsky/slp3/
 > * https://tutorials.datasciencedojo.com/building-data-science-products/
+> * https://tutorials.datasciencedojo.com/machine-learning-business-case/
 
 
 ## Take more classes from DataCamp:
