@@ -14,6 +14,7 @@
 > * https://web.stanford.edu/~jurafsky/slp3/
 > * https://tutorials.datasciencedojo.com/building-data-science-products/
 > * https://tutorials.datasciencedojo.com/machine-learning-business-case/
+> * https://tutorials.datasciencedojo.com/artificial-intelligence-social-good/
 
 
 ## Take more classes from DataCamp:
