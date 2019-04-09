@@ -184,6 +184,10 @@ Tutorials involving sql-ite and python:
 * http://www.sqlitetutorial.net/sqlite-python/
 
 
-Overview of NLP Workflows:
+# NLP 101/Overviews/High-Level Workflows:
+## Articles:
+
 * https://reader.elsevier.com/reader/sd/pii/S1877050918301121?token=8F7B2AA7D003286E2540045FA4759AADF3D808EEB440309287A70ECC851A1BB7884C68DB4D0EDE9733CD0C6A3CEF5C2A
-* Video tutorials: https://tutorials.datasciencedojo.com/text-analytics-with-r-overview/
+
+## Videos
+* Text Analytics Series: https://tutorials.datasciencedojo.com/text-analytics-with-r-overview/
