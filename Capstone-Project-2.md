@@ -81,9 +81,7 @@ Resources:
 
 * https://en.wikipedia.org/wiki/Lemma_(morphology)
 
-Model Interpretability:
 
-* https://twitter.com/srikanth_vikas/status/1092585613314772992
 
 * https://stackoverflow.com/questions/10401076/difference-between-constituency-parser-and-dependency-parser
 
@@ -153,16 +151,6 @@ Subset rows based on column conditions:
 https://en.wikipedia.org/wiki/Hierarchical_clustering#Divisive_clustering
 
 
-NLP:
-* https://stackoverflow.com/questions/38287772/cbow-v-s-skip-gram-why-invert-context-and-target-words
-* https://www.quora.com/What-are-the-continuous-bag-of-words-and-skip-gram-architectures
-
-
-Projects & write-ups to read:
-* https://medium.springboard.com/identifying-duplicate-questions-part-1-problem-description-data-processing-aef5ed66bb2d
-
-
-
 Using Python + Sqlite:
 * https://stackoverflow.com/questions/11769366/why-is-sqlalchemy-insert-with-sqlite-25-times-slower-than-using-sqlite3-directly
 * http://www.rmunn.com/sqlalchemy-tutorial/tutorial.html
@@ -190,6 +178,10 @@ Tutorials involving sql-ite and python:
 ## Videos
 * Text Analytics Series: https://tutorials.datasciencedojo.com/text-analytics-with-r-overview/
 
+## Good Explanations of NLP Concepts:
+* https://stackoverflow.com/questions/38287772/cbow-v-s-skip-gram-why-invert-context-and-target-words
+* https://www.quora.com/What-are-the-continuous-bag-of-words-and-skip-gram-architectures
+
 
 ***
 # Project Examples: 
@@ -200,3 +192,14 @@ Tutorials involving sql-ite and python:
 * https://stanford.edu/~kartiks2/kickstarter.pdf
 * https://towardsdatascience.com/should-i-use-kickstarter-to-fund-my-idea-2a56b40c9d44
 * https://nlp.stanford.edu/courses/cs224n/2015/reports/19.pdf
+
+## Other good NLP project write-ups:
+
+* https://medium.springboard.com/identifying-duplicate-questions-part-1-problem-description-data-processing-aef5ed66bb2d
+
+***
+
+Unrelated:
+Model Interpretability:
+
+* https://twitter.com/srikanth_vikas/status/1092585613314772992
