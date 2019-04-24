@@ -1,6 +1,7 @@
 Free books!:
 * https://openstax.org/subjects
 * https://www.openintro.org/stat/
+* http://www.nltk.org/book/
 
 
 
