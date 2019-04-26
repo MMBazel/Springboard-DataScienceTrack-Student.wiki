@@ -203,3 +203,10 @@ Unrelated:
 Model Interpretability:
 
 * https://twitter.com/srikanth_vikas/status/1092585613314772992
+
+
+
+* https://stackoverflow.com/questions/37917615/assign-the-result-of-a-loop-to-a-variable-in-python
+* https://www.datacamp.com/community/tutorials/scope-of-variables-python#LEGB
+* https://machinelearningmastery.com/introduction-to-expected-value-variance-and-covariance/
+* https://stackoverflow.com/questions/22611446/perform-2-sample-t-test
