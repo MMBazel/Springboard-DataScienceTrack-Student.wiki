@@ -210,3 +210,13 @@ Model Interpretability:
 * https://www.datacamp.com/community/tutorials/scope-of-variables-python#LEGB
 * https://machinelearningmastery.com/introduction-to-expected-value-variance-and-covariance/
 * https://stackoverflow.com/questions/22611446/perform-2-sample-t-test
+
+
+
+https://towardsdatascience.com/natural-language-processing-in-apache-spark-using-nltk-part-1-2-58c68824f660
+
+https://databricks.com/blog/2017/10/19/introducing-natural-language-processing-library-apache-spark.html
+
+https://nlp.johnsnowlabs.com/quickstart.html
+
+https://www.oreilly.com/library/view/apache-spark-for/9781785880100/ch06.html
