@@ -220,3 +220,12 @@ https://databricks.com/blog/2017/10/19/introducing-natural-language-processing-l
 https://nlp.johnsnowlabs.com/quickstart.html
 
 https://www.oreilly.com/library/view/apache-spark-for/9781785880100/ch06.html
+
+
+BigQuery:
+* https://www.kaggle.com/rtatman/sql-scavenger-hunt-handbook/?utm_medium=blog&utm_source=medium&utm_campaign=fcc
+* https://medium.freecodecamp.org/the-four-data-science-skills-i-didnt-learn-in-grad-school-and-how-to-learn-them-f2b039fc0f59
+* https://www.kaggle.com/sohier/beyond-queries-exploring-the-bigquery-api
+* https://cloud.google.com/blog/products/gcp/busting-12-myths-about-bigquery
+* https://cloud.google.com/bigquery/docs/bigqueryml-scientist-start
+* https://cloud.google.com/bigquery/docs/bigqueryml-analyst-start
