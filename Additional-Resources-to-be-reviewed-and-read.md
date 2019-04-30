@@ -76,3 +76,16 @@ Tableau:
 * https://onlinehelp.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields_lod_overview.htm
 * https://community.tableau.com/thread/141667
 * https://kb.tableau.com/articles/howto/sorting-segments-within-stacked-bars-by-value
+
+***
+
+Python:
+* Welcome to the Everyday Python Project - http://interactivepython.org/runestone/static/everyday/index.html
+*  https://runestone.academy/runestone/static/thinkcspy/index.html
+* https://runestone.academy/runestone/static/fopp/index.html
+* CS for All - https://www.cs.hmc.edu/csforall/
+* Problem Solving with Algorithms and Data Structures using Python - https://runestone.academy/runestone/static/pythonds/index.html
+* How to Think like a Data Scientis -  https://runestone.academy/runestone/static/httlads/index.html
+
+
+***
