@@ -41,3 +41,5 @@ https://www.cs.cornell.edu/courses/cs1110/2013sp/materials/definitions.php#postc
 https://a16z.com/2011/08/20/why-software-is-eating-the-world/
 
 https://www.geeksforgeeks.org/python-output-formatting/
+
+https://swcarpentry.github.io/python-novice-inflammation/08-defensive/index.html
