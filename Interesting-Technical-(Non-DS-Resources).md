@@ -23,3 +23,17 @@ https://realpython.com/python-coding-interview-tips/
 https://realpython.com/python-refactoring/
 
 https://docs.python-guide.org/writing/style/
+
+https://www.builtinla.com/2017/08/10/how-engineering-teams-function
+
+https://www.forbes.com/sites/forbestechcouncil/2018/12/18/how-successful-engineering-teams-function-like-a-jazz-combo/#343a16602250
+
+https://wiki.python.org/moin/UsingAssertionsEffectively
+
+https://www.programiz.com/python-programming/assert-statement
+
+https://stackoverflow.com/questions/5142418/what-is-the-use-of-assert-in-python
+
+https://stackoverflow.com/questions/35303332/what-are-preconditions-and-postconditions
+
+https://www.cs.cornell.edu/courses/cs1110/2013sp/materials/definitions.php#postcondition
