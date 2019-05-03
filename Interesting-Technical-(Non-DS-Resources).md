@@ -15,3 +15,11 @@ https://dev.to/lpasqualis/12-reasons-to-avoid-individual-code-ownership
 https://dev.to/rachelsoderberg/writing-good-method-variable-names-47il
 
 https://www.forbes.com/sites/forbestechcouncil/2018/12/18/how-successful-engineering-teams-function-like-a-jazz-combo/#343a16602250
+
+https://realpython.com/documenting-python-code/
+
+https://realpython.com/python-coding-interview-tips/
+
+https://realpython.com/python-refactoring/
+
+https://docs.python-guide.org/writing/style/
