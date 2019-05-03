@@ -37,3 +37,5 @@ https://stackoverflow.com/questions/5142418/what-is-the-use-of-assert-in-python
 https://stackoverflow.com/questions/35303332/what-are-preconditions-and-postconditions
 
 https://www.cs.cornell.edu/courses/cs1110/2013sp/materials/definitions.php#postcondition
+
+https://a16z.com/2011/08/20/why-software-is-eating-the-world/
