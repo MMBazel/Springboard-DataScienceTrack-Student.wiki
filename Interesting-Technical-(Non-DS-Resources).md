@@ -43,3 +43,7 @@ https://a16z.com/2011/08/20/why-software-is-eating-the-world/
 https://www.geeksforgeeks.org/python-output-formatting/
 
 https://swcarpentry.github.io/python-novice-inflammation/08-defensive/index.html
+
+https://www.reddit.com/r/AskReddit/comments/72tpym/what_is_the_best_its_not_a_bug_its_a_feature_that/
+
+https://www.wired.com/story/its-not-a-bug-its-a-feature/
