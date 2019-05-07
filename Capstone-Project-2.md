@@ -229,3 +229,11 @@ BigQuery:
 * https://cloud.google.com/blog/products/gcp/busting-12-myths-about-bigquery
 * https://cloud.google.com/bigquery/docs/bigqueryml-scientist-start
 * https://cloud.google.com/bigquery/docs/bigqueryml-analyst-start
+
+
+
+
+NLP:
+
+* https://medium.com/greyatom/learning-pos-tagging-chunking-in-nlp-85f7f811a8cb
+* https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/
