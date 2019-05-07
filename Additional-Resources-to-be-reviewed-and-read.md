@@ -89,3 +89,12 @@ Python:
 
 
 ***
+
+* http://www.cs.colorado.edu/~martin/slp.html#Chapter2
+* http://www.cs.colorado.edu/~martin/slp.html#Chapter2
+* https://cs.nyu.edu/courses/spring18/CSCI-UA.0480-009/
+* https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/index.htm
+* https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-864-advanced-natural-language-processing-fall-2005/lecture-notes/
+* https://ocw.mit.edu/courses/find-by-topic/#cat=engineering&subcat=computerscience&spec=artificialintelligence
+* https://ocw.mit.edu/courses/sloan-school-of-management/15-097-prediction-machine-learning-and-statistics-spring-2012/
+
