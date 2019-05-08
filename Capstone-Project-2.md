@@ -237,3 +237,4 @@ NLP:
 
 * https://medium.com/greyatom/learning-pos-tagging-chunking-in-nlp-85f7f811a8cb
 * https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/
+* https://www.analyticsvidhya.com/blog/2017/04/natural-language-processing-made-easy-using-spacy-%E2%80%8Bin-python/
