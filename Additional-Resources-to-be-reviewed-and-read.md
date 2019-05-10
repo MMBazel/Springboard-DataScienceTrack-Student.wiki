@@ -98,3 +98,14 @@ Python:
 * https://ocw.mit.edu/courses/find-by-topic/#cat=engineering&subcat=computerscience&spec=artificialintelligence
 * https://ocw.mit.edu/courses/sloan-school-of-management/15-097-prediction-machine-learning-and-statistics-spring-2012/
 * https://www.aclweb.org/anthology/W14-5206
+* https://towardsdatascience.com/a-comprehensive-guide-to-the-grammar-of-graphics-for-effective-visualization-of-multi-dimensional-1f92b4ed4149
+* https://towardsdatascience.com/understanding-feature-engineering-part-3-traditional-methods-for-text-data-f6f7d70acd41
+* https://spacy.io/usage/spacy-101
+* https://towardsdatascience.com/using-what-if-tool-to-investigate-machine-learning-models-913c7d4118f
+
+
+* https://towardsdatascience.com/pyviz-simplifying-the-data-visualisation-process-in-python-1b6d2cb728f1
+* https://towardsdatascience.com/interpretable-machine-learning-1dec0f2f3e6b
+* https://towardsdatascience.com/animations-with-matplotlib-d96375c5442c
+* https://towardsdatascience.com/democratising-machine-learning-with-h2o-7f2f79e10e3f
+* https://towardsdatascience.com/interactive-data-visualization-with-d3-js-43fc3428a27e
