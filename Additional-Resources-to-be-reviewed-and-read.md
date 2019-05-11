@@ -112,3 +112,9 @@ Python:
 
 
 * https://www.oreilly.com/library/view/applied-text-analysis/9781491963036/ch04.html
+
+
+NLP:
+* https://www.youtube.com/watch?v=gJJQs47aUQ0
+* https://www.youtube.com/watch?v=jB1-NukGZm0
+* https://medium.com/@pemagrg/nlp-for-beninners-using-spacy-6161cf48a229
