@@ -109,3 +109,6 @@ Python:
 * https://towardsdatascience.com/animations-with-matplotlib-d96375c5442c
 * https://towardsdatascience.com/democratising-machine-learning-with-h2o-7f2f79e10e3f
 * https://towardsdatascience.com/interactive-data-visualization-with-d3-js-43fc3428a27e
+
+
+* https://www.oreilly.com/library/view/applied-text-analysis/9781491963036/ch04.html
