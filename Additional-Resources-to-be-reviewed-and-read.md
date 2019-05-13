@@ -118,3 +118,7 @@ NLP:
 * https://www.youtube.com/watch?v=gJJQs47aUQ0
 * https://www.youtube.com/watch?v=jB1-NukGZm0
 * https://medium.com/@pemagrg/nlp-for-beninners-using-spacy-6161cf48a229
+
+
+Fleshed out pythone notebook in Kaggle:
+*  https://www.kaggle.com/rahullalu/home-credit-default-risk-eda
