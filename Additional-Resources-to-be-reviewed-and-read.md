@@ -122,3 +122,5 @@ NLP:
 
 Fleshed out pythone notebook in Kaggle:
 *  https://www.kaggle.com/rahullalu/home-credit-default-risk-eda
+
+* Better ways to ecnode: https://towardsdatascience.com/smarter-ways-to-encode-categorical-data-for-machine-learning-part-1-of-3-6dca2f71b159
