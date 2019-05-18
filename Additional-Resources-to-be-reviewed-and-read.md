@@ -158,3 +158,8 @@ Multi Level Classification:
 
 
 * https://www.datacamp.com/community/tutorials/pickle-python-tutorial
+* https://stackoverflow.com/questions/41335718/keep-same-dummy-variable-in-training-and-testing-data
+* https://jorisvandenbossche.github.io/blog/2018/05/28/scikit-learn-columntransformer/
+* https://stackoverflow.com/questions/33091376/python-what-is-exactly-sklearn-pipeline-pipeline
+* https://stackoverflow.com/questions/39001956/sklearn-pipeline-how-to-apply-different-transformations-on-different-columns
+
