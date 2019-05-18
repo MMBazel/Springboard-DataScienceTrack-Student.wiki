@@ -124,3 +124,14 @@ Fleshed out pythone notebook in Kaggle:
 *  https://www.kaggle.com/rahullalu/home-credit-default-risk-eda
 
 * Better ways to ecnode: https://towardsdatascience.com/smarter-ways-to-encode-categorical-data-for-machine-learning-part-1-of-3-6dca2f71b159
+
+
+Dealing with Categorical Variables:
+
+* https://medium.com/hugo-ferreiras-blog/dealing-with-categorical-features-in-machine-learning-1bb70f07262d
+* https://www.kaggle.com/rahullalu/home-credit-default-risk-eda
+* https://www.kaggle.com/questions-and-answers/61528
+* https://stackoverflow.com/questions/25239958/impute-categorical-missing-values-in-scikit-learn
+* https://towardsdatascience.com/the-tale-of-missing-values-in-python-c96beb0e8a9d
+* https://www.datacamp.com/community/tutorials/categorical-data
+* 
