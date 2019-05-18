@@ -166,3 +166,8 @@ Multi Level Classification:
 
 * https://towardsdatascience.com/preprocessing-with-sklearn-a-complete-and-comprehensive-guide-670cb98fcfb9
 * https://medium.com/@ageitgey/natural-language-processing-is-fun-9a0bff37854e
+
+* https://medium.com/vickdata/a-simple-guide-to-scikit-learn-pipelines-4ac0d974bdcf
+* https://medium.com/vickdata/programming-skills-a-complete-roadmap-for-learning-data-science-part-1-7913b289751b
+* https://www.kaggle.com/sermakarevich/sklearn-pipelines-tutorial
+* https://medium.com/@chrisfotache/text-classification-in-python-pipelines-nlp-nltk-tf-idf-xgboost-and-more-b83451a327e0
