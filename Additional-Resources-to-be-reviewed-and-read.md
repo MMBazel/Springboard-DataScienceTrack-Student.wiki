@@ -195,3 +195,5 @@ Multi Level Classification:
 
 
 * https://www.quora.com/What-is-the-difference-between-tfidfVectorizer-and-TfidfTransformer-And-what-about-their-output
+
+* https://www.tensorscience.com/nlp/sentiment-analysis-tutorial-in-python-classifying-reviews-on-movies-and-products
