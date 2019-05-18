@@ -192,3 +192,6 @@ Multi Level Classification:
 
 * https://jakevdp.github.io/PythonDataScienceHandbook/05.05-naive-bayes.html
 * https://www.datacamp.com/community/tutorials/naive-bayes-scikit-learn
+
+
+* https://www.quora.com/What-is-the-difference-between-tfidfVectorizer-and-TfidfTransformer-And-what-about-their-output
