@@ -163,3 +163,5 @@ Multi Level Classification:
 * https://stackoverflow.com/questions/33091376/python-what-is-exactly-sklearn-pipeline-pipeline
 * https://stackoverflow.com/questions/39001956/sklearn-pipeline-how-to-apply-different-transformations-on-different-columns
 
+
+* https://towardsdatascience.com/preprocessing-with-sklearn-a-complete-and-comprehensive-guide-670cb98fcfb9
