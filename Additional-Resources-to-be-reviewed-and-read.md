@@ -171,3 +171,24 @@ Multi Level Classification:
 * https://medium.com/vickdata/programming-skills-a-complete-roadmap-for-learning-data-science-part-1-7913b289751b
 * https://www.kaggle.com/sermakarevich/sklearn-pipelines-tutorial
 * https://medium.com/@chrisfotache/text-classification-in-python-pipelines-nlp-nltk-tf-idf-xgboost-and-more-b83451a327e0
+
+
+* https://medium.com/dunder-data/from-pandas-to-scikit-learn-a-new-exciting-workflow-e88e2271ef62
+* https://github.com/scikit-learn/scikit-learn/issues/12494
+* https://medium.com/hugo-ferreiras-blog/dealing-with-categorical-features-in-machine-learning-1bb70f07262d
+* https://scikit-learn.org/stable/tutorial/statistical_inference/putting_together.html#pipelining
+* https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html
+* https://medium.com/@chrisfotache/text-classification-in-python-pipelines-nlp-nltk-tf-idf-xgboost-and-more-b83451a327e0
+
+
+
+* https://www.datacamp.com/community/tutorials/naive-bayes-scikit-learn
+* https://jakevdp.github.io/PythonDataScienceHandbook/05.05-naive-bayes.html
+* http://shop.oreilly.com/product/0636920034919.do
+
+* http://zacstewart.com/2014/08/05/pipelines-of-featureunions-of-pipelines.html
+* https://stackoverflow.com/questions/28384680/scikit-learns-pipeline-a-sparse-matrix-was-passed-but-dense-data-is-required
+* http://zacstewart.com/2014/08/05/pipelines-of-featureunions-of-pipelines.html
+
+* https://jakevdp.github.io/PythonDataScienceHandbook/05.05-naive-bayes.html
+* https://www.datacamp.com/community/tutorials/naive-bayes-scikit-learn
