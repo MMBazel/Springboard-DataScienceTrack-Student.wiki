@@ -134,4 +134,27 @@ Dealing with Categorical Variables:
 * https://stackoverflow.com/questions/25239958/impute-categorical-missing-values-in-scikit-learn
 * https://towardsdatascience.com/the-tale-of-missing-values-in-python-c96beb0e8a9d
 * https://www.datacamp.com/community/tutorials/categorical-data
-* 
+*
+
+Multi Level Classification:
+* https://towardsdatascience.com/multi-label-text-classification-with-scikit-learn-30714b7819c5
+* https://towardsdatascience.com/smarter-ways-to-encode-categorical-data-for-machine-learning-part-1-of-3-6dca2f71b159
+* https://www.kaggle.com/dansbecker/using-categorical-data-with-one-hot-encoding
+* https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html#sklearn.impute.SimpleImputer
+* https://scikit-learn.org/stable/modules/impute.html
+* https://stackoverflow.com/questions/42204250/how-to-do-onehotencoding-in-sklearn-pipeline
+* https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html
+
+
+
+* https://www.kaggle.com/learn/embeddings
+* https://www.kaggle.com/alexisbcook/xgboost
+* https://www.kaggle.com/alexisbcook/cross-validation
+* https://www.kaggle.com/alexisbcook/pipelines
+* https://www.kaggle.com/alexisbcook/categorical-variables
+* https://www.kaggle.com/learn/intermediate-machine-learning
+* https://www.kaggle.com/learn/pandas
+* https://www.kaggle.com/learn/overview
+
+
+
