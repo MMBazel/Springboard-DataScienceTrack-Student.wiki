@@ -48,8 +48,8 @@ This DataCamp resource provides a strong foundation in data visualization in Pyt
 ***
 
 
-Chapter 4.2 - Write Better Python Code
-## 1 Video: Transforming Code into Beautiful, Idiomatic Python
+## Chapter 4.2 - Write Better Python Code
+**1 Video: Transforming Code into Beautiful, Idiomatic Python**
   Students typically spend 1 - 1.5 Hours  
 
 * https://www.youtube.com/watch?v=OSGv2VnC0go
@@ -57,7 +57,7 @@ Chapter 4.2 - Write Better Python Code
 
 As Guido van Rossum, creator of Python, has said, “Code is read more often than it is written.” As a data scientist, it’s critical that you learn to write code that is easy to read and modify. This video tutorial by Raymond Hettinger teaches you to take advantage of Python’s best features and improve existing code through a series of code transformations.
 
-## 2 Video: PEP8 and Writing Readable Code
+**2 Video: PEP8 and Writing Readable Code**
   Students typically spend 10 - 15 Minutes  
 
 
@@ -65,7 +65,7 @@ As Guido van Rossum, creator of Python, has said, “Code is read more often tha
 
 This tutorial provides an overview of PEP8, the communal coding standard that has been widely adopted by the Python developer community.
 
-## 3 Video: The Importance of Perseverance in Programming
+**3 Video: The Importance of Perseverance in Programming**
   Students typically spend 20 - 40 Minutes  
 * https://www.youtube.com/watch?v=DwQ7psiU23I
 
@@ -86,11 +86,11 @@ We highly recommend taking some time to read through the entire PEP8 coding guid
 
 ***
 
-Capstone Project Proposal
+## Capstone Project Proposal
 By this time, you should have a solid capstone project idea and dataset to convert to a project proposal. The next few resources will help you frame the problem in a meaningful and compelling way. This is often an iterative process and entire semester-long classes are devoted to this exercise in graduate programs, so don’t give up! You may slightly shift the focus of your statement and a proposal as you start your exploratory data analysis later in the course, which is normal.
 
 
-1 Video: Using Decisions in Framing Analytics Problems
+**1 Video: Using Decisions in Framing Analytics Problems**
   Students typically spend 30 - 40 Minutes  
 
 * https://www.youtube.com/watch?v=B_gbR6Tj5ss
@@ -104,7 +104,7 @@ In data science applications, a key determinant of success is how you can frame 
    What’s the value of an improved decision?
 
 
-2 Article: Training Data Scientists: Problem Solving
+**2 Article: Training Data Scientists: Problem Solving**
  Read article  
   Students typically spend 10 - 15 Minutes  
 
