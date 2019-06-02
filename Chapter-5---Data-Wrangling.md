@@ -118,6 +118,9 @@ In this DataCamp resource, you'll extend your knowledge of data import in Python
 * https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-apis-application-programming-interfaces-5-apis-a-data-scientist-must-know/
 * API example using Requests and Python: https://www.youtube.com/watch?time_continue=141&v=WyOYwfIgPDQ
 * Rest APIs 101: https://www.youtube.com/watch?v=7YcW25PHnAA
+* Using scrapy: https://www.youtube.com/watch?v=O_j3OTXw2_E
+
+Web scraping is a way to create datasets where none are easily available. In this tutorial, you’ll learn how to create a dataset from a crowdfunding website. We recommend that you go through this tutorial only if your capstone project involves web scraping. If it doesn’t, feel free to skip or return to it later.
 
 ### Additional Resources:
 * Requests: HTTP for Humans - http://docs.python-requests.org/en/master/
