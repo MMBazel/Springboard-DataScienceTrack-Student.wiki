@@ -30,8 +30,57 @@ This unit covers core machine learning (ML) techniques. It explores supervised a
 
 Imagine you have some initial data that’s labeled “True/False” or “Spam/Not Spam” and you want to extract “features” from the data that, when passed through a function, generate the labels as accurately as possible. To find this function, you’d use a classification algorithm to automatically generate labels for those that don’t have one. In this unit, you’ll learn classification algorithms.
 
+
+1 Video: Bias and Regression
+To get started with machine learning, you’ll learn about regression, a technique to predict unknown values when the values are real numbers. For example, you’d use regression to predict the amount of time a customer spends on a website, given data about characteristics and behavior of past customers. In this module, you’ll study the simplest regression approach, linear regression, through a Harvard University course. View the presentation slides here.
+
 * [Video: Bias and Regression](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=afe70053-b8b7-43d3-9c2f-f482f479baf7) - 
 [Bias and Regression Powerpoint Slides](https://github.com/cs109/2015/blob/master/Lectures/07-BiasAndRegression.pdf)
+
+Please pay close attention both to the different types of bias that can arise, which are discussed during the first 15 minutes of the talk and to the derivation of the linear model, which starts at 50:00.
+
+  Students typically spend
+2 - 3 Hours  
+
+
+
+
+2 Video: Regression (continued)
+We finish up with linear regression and start exploring linear logistic regression, one of the simplest approaches to classification. For example, given data about characteristics and behavior of past customers, you might use classification to predict whether a customer will actually make a purchase, a binary outcome instead of a real number. This Harvard University lecture covers concepts that are critical both to your understanding of machine learning as well as relevant to job interviews. Please pay close attention to concepts such as collinearity (15:00), odds ratios (25:00), Curse of Dimensionality (40:00), and Lasso vs. Ridge regularization (1:00:00). View the presentation slides here.
+
+Questions related to these topics come up frequently in interviews, so make sure to understand them well and discuss with your mentor if you have further questions.
+
+
+  Students typically spend
+2 - 3 Hours  
+
+* https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=c322c0d5-9cf9-4deb-b59f-d6741064ba8a
+* https://github.com/cs109/2015/blob/master/Lectures/08-RegressionContinued.pdf
+
+
+3 Video: Classification, kNN, Cross-validation, Dimensionality Reduction
+How do you know how well your model does on data it hasn’t seen before? After all, a model needs to generalize beyond the examples it’s already been shown. In this unit, we’ll cover some important techniques to estimate the generalization capability of a model, and the metrics used to evaluate a model. We’ll also cover dimensionality reduction, an important technique to create simpler models, and we’ll visualize more complex models with high-dimensional data.
+
+
+In this lecture,please pay close attention to the concepts of validation (35:00) and dimensionality reduction (55:00). Both concepts are frequently assessed in interviews, so make sure you understand why they’re useful. View presentation slides here.
+
+* https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=c322c0d5-9cf9-4deb-b59f-d6741064ba8a
+* https://github.com/cs109/2015/blob/master/Lectures/09-ClassificationPCA.pdf
+
+  Students typically spend
+2 - 3 Hours  
+
+
+
+
+4 Interactive Exercises: Supervised Learning with Scikit-Learn
+Open exercises  
+In this DataCamp resource, you'll learn how to use Python to perform supervised learning, an essential component of machine learning. Using real datasets, you’ll learn how to build predictive models, tune their parameters, and tell how well they’ll perform on unseen data. In this module, you’ll become familiar with scikit-learn, one of the most popular and user-friendly machine learning libraries for Python.
+
+  Students typically spend
+4 - 6 Hours 
+
+
 
 Boston Housing Mini Project Help:
 * [log transformation](https://people.duke.edu/~rnau/411log.htm)
@@ -88,11 +137,24 @@ Some of the concepts in the following sections require a basic understanding of 
 
 * [Best Practices Part 2](https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=afee45b9-dcf5-4f29-bc60-871aa78f1cf8) - [Presentation here](https://github.com/cs109/2015/blob/master/Lectures/14-Recommendations_MapReduce.pdf)
 
+***
+# Chapter 10.5 Introduction to Unsupervised Learning
+What do you do if you have data but no labels, and you want to find some structure in the data by defining your own classes? It’s time for unsupervised learning!
 
 
+Linear and logistic regression are both examples of “supervised” learning algorithms (i.e. they create a model of the world by looking at labeled examples). In contrast, clustering is an “unsupervised” algorithm (i.e. it does not need labeled examples). Clustering is used to automatically find groups in datasets. For example, given a data set about customer characteristics, like age, gender, or education, we might use clustering to automatically discover interesting customer segments.
+
+
+This Harvard University lecture is rich in concepts that are fundamental to learning data science and acing your interviews. Pay close attention to the definition of unsupervised learning (10:00), the K-Means algorithm (17:00), the “Elbow method” for evaluating K-means (31:00), and the Hierarchical Clustering algorithm (50:00). Begin watching this lecture at 9:55. View the presentation slides here.
+* 
+
+* https://scikit-learn.org/stable/tutorial/basic/tutorial.html
+* https://github.com/ogrisel/sklearn_pycon2014
+* https://www.youtube.com/watch?v=HjAB45qsx_c
 
 ***
 # Chapter 10.6 Storytelling Presentation
 
 * [Book: Resonate](https://www.amazon.com/Resonate-Present-Stories-Transform-Audiences/dp/0470632011)
 * [Book: Presentation Zen](https://www.amazon.com/Presentation-Zen-Simple-Design-Delivery/dp/0321811984/ref=pd_sim_14_3?_encoding=UTF8&pd_rd_i=0321811984&pd_rd_r=74d7bac3-02fc-11e9-b40e-45b207f2ee03&pd_rd_w=9d0It&pd_rd_wg=0vMRt&pf_rd_p=18bb0b78-4200-49b9-ac91-f141d61a1780&pf_rd_r=CJCNH8VQJK43YW1SFRE8&psc=1&refRID=CJCNH8VQJK43YW1SFRE8)
+* https://matterhorn.dce.harvard.edu/engage/player/watch.html?id=d213b305-65a8-4ee8-95d3-4dfc4a437205
