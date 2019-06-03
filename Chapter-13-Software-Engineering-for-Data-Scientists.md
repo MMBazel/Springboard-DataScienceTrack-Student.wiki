@@ -64,3 +64,44 @@ Testing and debugging are often treated as chores by many programmers (and anyon
 
 ### [Video: Ned Batchelder: Getting Started Testing - PyCon 2014](https://www.youtube.com/watch?v=FxSsnHeWQBY&feature=youtu.be) 
 - Although many people may view tests as an arduous task, they’re actually a solution to a problem that is important to you: Does my code work? This tutorial shows how Python tests are written and why.
+
+
+### Video: Best Debugging Practices for Python
+  Students typically spend 1.5 - 2 Hours  
+* https://www.youtube.com/watch?v=04paHt9xG9U
+
+Debugging is a daily activity of any programmer. Frequently, it is assumed that programmers can debug. However, programmers often have to deal with existing code that simply does not work. This tutorial attempts to change that by introducing concepts for debugging and corresponding programming techniques. It will teach you debugging methods far beyond the usual insertion of print() statements that you’ve been used to so far.
+
+
+### Video: Testing for Data Scientists   OPTIONAL 
+ Watch video  
+ Students typically spend 3 - 4 Hours  
+* https://www.youtube.com/watch?v=yACtdj1_IxE&feature=youtu.be
+
+In this tutorial, you'll gain practical hands-on experience writing tests in a data science setting so that you can continually ensure the integrity of your code and data. You'll learn how to use py.test, coverage.py, and hypothesis to write better tests for your code. You’ll learn both testing best practices used in general, as well as those that are more directly related to data science-specific work.
+
+***
+
+## Working with Production Systems
+Building machine learning models in a Jupyter Notebook is one thing, but actually deploying those models in the real world requires some more work and skill. Knowing how to do that well will make you stand out to your team members and massively successful at your data science job.
+
+1 Video: Deploying Python Models to Production
+  Students typically spend 30 - 50 Minutes 
+* https://www.youtube.com/watch?v=f3I0izerPvc
+
+In this talk, you’ll learn how to deploy Pandas/Scikit machine learning models to production using Flask, Docker, and Kubernetes. You’ll also understand the Continuous Integration (CI) process which automated away all manual steps.
+
+
+2 Interactive Exercises: Production Data Science using Git
+ Open exercises  
+ Students typically spend 1 - 2 Hours  
+* https://github.com/Satalia/production-data-science
+
+This guide merges the gap that data scientists may have in software development practices. You’ll look at the data science workflow in Python that adapts ideas from software development to ease collaborations and keep the project in a state that is easy to productionize.
+
+
+3 Video: From Model to Production Like a Pro
+  Students typically spend 30 - 50 Minutes 
+* https://www.youtube.com/watch?v=MKrPXfvIWoc
+
+After an initial data-science proof-of-concept is completed, it often needs to be professionalized and deployed to production. Underestimating this step often leads to higher maintenance and slower time-to-market of new features. In this talk, you’ll learn a set of practical software-engineering best practices for industrializing a machine-learning model to help minimize such problems.
