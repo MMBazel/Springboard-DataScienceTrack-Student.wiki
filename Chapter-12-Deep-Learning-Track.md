@@ -54,12 +54,12 @@ Please email support@springboard.com to request your Lynda login information.
 
 ## Fundamentals of Deep Learning
 
-* How Neural Networks work: https://www.youtube.com/watch?v=ILsA4nyG7I0
+* [How Neural Networks Work?](https://www.youtube.com/watch?v=ILsA4nyG7I0)https://www.youtube.com/watch?v=ILsA4nyG7I0
 
 A slightly more technical, but still gentle introduction to the principles behind neural networks, including backpropagation.
 
 
-* Video: Deep Learning Demystified: https://www.youtube.com/watch?time_continue=400&v=Q9Z20HCPnww
+* [Video: Deep Learning Demiystified](https://www.youtube.com/watch?time_continue=400&v=Q9Z20HCPnww)
 
 Most explanations of deep learning are tough to understand if you aren't fluent in math and computers, or they make it sound like magic. This is a description of deep neural networks with no fancy math and no computer jargon.
 
