@@ -87,3 +87,35 @@ This section covers a set of Python tools and libraries that make building and t
 ## Common Neural Network Architectures
 
 As you may have gathered, deep networks can have an infinite number of potential architectures and parameters to tune. How do you know which ones work? Fortunately, experienced data scientists have identified a few practical architectures for the most common types of problems and data that you might encounter. In this section, we’ll cover some of them, with tutorials on how to implement and tune them in practice.
+
+
+* [1 Video: How Convolutional Neural Networks work](https://www.youtube.com/watch?v=FmpDIaiMIeA)
+
+Convolutional neural networks (CNNs) underly many applications around image recognition. This tutorial provides an introductory overview on how CNNs work, and introduces the concept of the convolution in deep learning.
+
+* [2 Video: Building a CNN using TensorFlow](https://www.youtube.com/watch?v=HMcx-zY8JSg)
+
+This hands-on tutorial shows you how to identify digits in the MNIST dataset using a convolutional neural network. MNIST is the “Hello World” of deep learning, whereas CNNs are at the core of most image recognition tasks today.
+
+* [3 Video: Recurrent Neural Networks](https://www.youtube.com/watch?v=WCUNPb-5EYI)
+
+Recurrent neural networks (RNNs) are a specific neural network architecture that deals with unstructured data, including text, speech, and video. They’re at the frontier of text and NLP technologies today.  This tutorial provides a high level overview of this methodology.
+
+
+* [4 Video: Using TensorFlow for Time Series Analysis](https://www.youtube.com/watch?v=A7Lj_5AIkWQ)
+
+This hands-on tutorial will show you how to implement RNNs using Tensorflow to predict the next event in a time series dataset. This can be applied to any kind of sequential data.
+
+* [5 Article: Transfer Learning](https://www.analyticsvidhya.com/blog/2017/06/transfer-learning-the-art-of-fine-tuning-a-pre-trained-model/)
+
+Transfer learning includes techniques to allow the learning accomplished by one neural network model to be used in another, thereby saving a lot of time and computational power. They allow data scientists to use complex, published architectures, that have already been trained on large amounts of data using immense GPU-based computational power and apply them directly to their own datasets.
+
+* [6 Video: Generative Adversarial Networks](https://www.youtube.com/watch?v=JXx2MYtAU3o)
+
+This amazing talk by Gene Kogan describes a new technology called Generative Adversarial Networks (GANs), which are composed of two networks working together competitively to produce realistic images, video or other media. For anyone who’s interested in synthesizing realistic media, this talk is a must-see.
+
+* [7 Link: TensorFlow Tutorials   OPTIONAL ](https://www.tensorflow.org/tutorials/)
+
+A repository of tutorials on how to use TensorFlow for various applications. Covers everything from the basics, through specific implementations of various neural network architectures, all the way up to software development in TensorFlow.
+
+* [Test Sheet](https://docs.google.com/document/d/1jT4A34K-jcJPSunvUScznUNGk5xuQYB2Clt3w37VvW0/edit)
