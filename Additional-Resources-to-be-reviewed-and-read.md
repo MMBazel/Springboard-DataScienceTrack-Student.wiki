@@ -199,3 +199,9 @@ Multi Level Classification:
 * https://www.tensorscience.com/nlp/sentiment-analysis-tutorial-in-python-classifying-reviews-on-movies-and-products
 
 * SMOTE: https://towardsdatascience.com/yet-another-twitter-sentiment-analysis-part-1-tackling-class-imbalance-4d7a7f717d44
+
+* Wining Data Science Competitions: https://medium.com/manomano-tech/how-i-won-the-data-science-olympics-2019-with-code-550a8d9c8228
+
+* DS Projects Wiki: https://www.analyticsvidhya.com/blog/2018/05/24-ultimate-data-science-projects-to-boost-your-knowledge-and-skills/
+
+* Dataops: https://retina.ai/blog/dataops-principles/?utm_campaign=Data_Elixir&utm_medium=email&utm_source=Data_Elixir_236
