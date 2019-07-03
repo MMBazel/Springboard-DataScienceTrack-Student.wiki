@@ -197,3 +197,5 @@ Multi Level Classification:
 * https://www.quora.com/What-is-the-difference-between-tfidfVectorizer-and-TfidfTransformer-And-what-about-their-output
 
 * https://www.tensorscience.com/nlp/sentiment-analysis-tutorial-in-python-classifying-reviews-on-movies-and-products
+
+* SMOTE: https://towardsdatascience.com/yet-another-twitter-sentiment-analysis-part-1-tackling-class-imbalance-4d7a7f717d44
