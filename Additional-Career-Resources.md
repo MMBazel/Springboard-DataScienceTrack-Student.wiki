@@ -2,3 +2,4 @@ https://medium.freecodecamp.org/how-i-went-from-newbie-to-software-engineer-in-9
 
 
 https://www.iwillteachyoutoberich.com/blog/thank-you/bj-fogg-master-class/
+
