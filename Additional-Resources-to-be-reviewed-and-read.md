@@ -205,3 +205,5 @@ Multi Level Classification:
 * DS Projects Wiki: https://www.analyticsvidhya.com/blog/2018/05/24-ultimate-data-science-projects-to-boost-your-knowledge-and-skills/
 
 * Dataops: https://retina.ai/blog/dataops-principles/?utm_campaign=Data_Elixir&utm_medium=email&utm_source=Data_Elixir_236
+
+https://www.dataquest.io/blog/free-books-learn-data-science/
