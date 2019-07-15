@@ -3,3 +3,4 @@ https://medium.freecodecamp.org/how-i-went-from-newbie-to-software-engineer-in-9
 
 https://www.iwillteachyoutoberich.com/blog/thank-you/bj-fogg-master-class/
 
+https://multithreaded.stitchfix.com/blog/2016/03/16/engineers-shouldnt-write-etl/
