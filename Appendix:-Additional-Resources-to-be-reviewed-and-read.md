@@ -210,4 +210,10 @@ https://www.dataquest.io/blog/free-books-learn-data-science/
 
 * https://jalammar.github.io/visual-numpy/
 
-* 
+* https://eng.uber.com/neural-networks-uncertainty-estimation/
+
+* https://medium.com/manomano-tech/how-i-won-the-data-science-olympics-2019-with-code-550a8d9c8228
+
+* http://setosa.io/ev/principal-component-analysis/
+
+* http://statweb.stanford.edu/~jtaylo/courses/stats203/notes/penalized.pdf
