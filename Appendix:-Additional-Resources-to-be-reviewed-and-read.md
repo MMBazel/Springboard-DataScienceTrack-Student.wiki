@@ -222,4 +222,12 @@ https://www.dataquest.io/blog/free-books-learn-data-science/
 
 * https://tim.blog/2019/07/03/the-tim-ferriss-show-transcripts-josh-waitzkin-how-to-cram-2-months-of-learning-into-1-day-375/
 
-* 
+* https://blog.floydhub.com/localize-and-detect-corrosion-with-tensorflow-object-detection-api/
+
+* https://www.forbes.com/sites/louiscolumbus/2018/06/11/10-ways-machine-learning-is-revolutionizing-supply-chain-management/#c328c8f3e370
+
+* https://towardsdatascience.com/data-driven-growth-with-python-part-2-customer-segmentation-5c019d150444
+
+* https://docs.python-guide.org/
+
+* https://github.com/smit5490/CustomerChurn/blob/master/ChurnRateAnalysis.ipynb
