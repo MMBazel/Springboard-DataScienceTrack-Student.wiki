@@ -9,6 +9,8 @@
 * https://www.quora.com/How-do-you-take-a-machine-learning-model-to-production
 * https://onlinexperiences.com/scripts/Server.nxp?LASCmd=AI:1;F:US!100&PreviousLoginCount=0&ForceProfileToBeFilledOut=0&DisplayItem=NULL&ShowKey=67334&ShowFrameFormatOverride=NULL&RandomValue=1562717565156
 
+* https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
+
 ***
 
 
