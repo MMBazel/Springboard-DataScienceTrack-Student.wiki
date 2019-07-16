@@ -14,6 +14,14 @@
 * https://confusedcoders.com/data-engineering/data-engineering-part-2-productionizing-big-data-etl-with-apache-airflow
 
 * http://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/
+
+* https://www.kdnuggets.com/2019/06/understanding-cloud-data-services.html
+
+* https://towardsdatascience.com/democratising-machine-learning-with-h2o-7f2f79e10e3f
+
+* https://medium.com/tensorflow/how-swisscoms-custom-built-tensorflow-model-improved-business-operations-by-classifying-text-ad5e76c88124
+
+* 
 ***
 
 
