@@ -217,3 +217,9 @@ https://www.dataquest.io/blog/free-books-learn-data-science/
 * http://setosa.io/ev/principal-component-analysis/
 
 * http://statweb.stanford.edu/~jtaylo/courses/stats203/notes/penalized.pdf
+
+* https://medium.com/microsoftazure/credit-card-fraud-detection-with-azure-data-science-virtual-machine-a121dc2fd1b5
+
+* https://tim.blog/2019/07/03/the-tim-ferriss-show-transcripts-josh-waitzkin-how-to-cram-2-months-of-learning-into-1-day-375/
+
+* 
