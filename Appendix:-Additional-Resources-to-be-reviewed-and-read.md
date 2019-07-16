@@ -207,3 +207,7 @@ Multi Level Classification:
 * Dataops: https://retina.ai/blog/dataops-principles/?utm_campaign=Data_Elixir&utm_medium=email&utm_source=Data_Elixir_236
 
 https://www.dataquest.io/blog/free-books-learn-data-science/
+
+* https://jalammar.github.io/visual-numpy/
+
+* 
