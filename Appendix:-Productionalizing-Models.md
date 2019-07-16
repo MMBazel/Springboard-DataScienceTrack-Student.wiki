@@ -11,6 +11,9 @@
 
 * https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
 
+* https://confusedcoders.com/data-engineering/data-engineering-part-2-productionizing-big-data-etl-with-apache-airflow
+
+* http://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/
 ***
 
 
