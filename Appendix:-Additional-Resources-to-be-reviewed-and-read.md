@@ -234,3 +234,6 @@ https://www.dataquest.io/blog/free-books-learn-data-science/
 
 When to use which visualization packages?:
 * https://pbpython.com/python-vis-flowchart.html
+
+Understanding a grammar of graphics:
+*  http://vita.had.co.nz/papers/layered-grammar.pdf
