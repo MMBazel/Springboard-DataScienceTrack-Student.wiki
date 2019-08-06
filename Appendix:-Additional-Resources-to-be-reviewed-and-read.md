@@ -231,3 +231,6 @@ https://www.dataquest.io/blog/free-books-learn-data-science/
 * https://docs.python-guide.org/
 
 * https://github.com/smit5490/CustomerChurn/blob/master/ChurnRateAnalysis.ipynb
+
+When to use which visualization packages?:
+* https://pbpython.com/python-vis-flowchart.html
