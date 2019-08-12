@@ -16,3 +16,24 @@
 * https://www.pecan.ai/resources/data-scientist-and-the-ceo-a-new-important-relationship-pecan
 * https://machinelearningmastery.com/sarima-for-time-series-forecasting-in-python/
 * https://www.datascience.com/blog/production-level-code-for-data-science
+* https://www.datasciencedreamjob.com/products/data-science-dream-job-full-course/categories/879629/posts/2888388
+
+* Hemanshu:speech_balloon:  Jul 19th at 10:04 AM
+Hi @Kyle @Harpreet @Chris @Randy Lao
+I have created a house price prediction system and hosted in AWS cloud EC2 Instance.
+From past couple of months i created many ML models but i was always curious on how they  will be deployed in real world. Keeping this in mind i started a project to design
+a complete end to machine learning business case with main focus on UI design.
+After learning basic of php and javascript i designed a website for house price prediction
+system. For simplicity i used Linear Regression and Boston housing dataset.
+Here is the link for the website: http://18.222.217.177/house_price_project/
+Let me know your thoughts on this and where i can improve further.
+
+* https://datascienceplus.com/building-a-book-recommender-system-the-basics-knn-and-matrix-factorization/
+* https://aws.amazon.com/machine-learning/learn/?&trk=psm_a131L000005vAEcQAM&trkCampaign=pac-MLAI-2019-MLU-Go_Deep_With_ML-Webpage&sc_channel=psm&sc_campaign=pac-mlai-2019-mlu-psm-li-skill_up_for_free_with_aws_go_deep&sc_publisher=LI&sc_category=Machine%20Learning&sc_country=NAMER&sc_geo=NAMER&sc_outcome=AIML_Digital_Marketing&sc_detail=1200x628&sc_content=Go_Deep_With_ML&sc_segment=Skill-up&sc_medium=PAC-AIML-Multi%7CLI%7CSocial-Multi%7CAll%7CPA%7CMachine%20Learning%7CAIML%7CNAMER%7CEN%7CSponsored%20Content%7Cxx%7CGo-Deep-With-ML
+* https://francescopochetti.com/how-to-build-an-expense-tracker-with-aws-textract/
+* https://towardsdatascience.com/introduction-to-decision-intelligence-5d147ddab767
+* https://realpython.com/pyspark-intro/
+* https://markmanson.net/do-something
+* http://18.222.217.177/house_price_project/
+* https://case.edu/datascience/sites/case.edu.datascience/files/2018-06/Leek-ADataAnalysisStructureAndOrganizing.pdf
+*  
