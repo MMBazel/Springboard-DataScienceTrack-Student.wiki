@@ -240,3 +240,13 @@ Understanding a grammar of graphics:
 
 Installing from Jupyter notebook:
 * https://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/
+
+
+Code Review & Linters:
+* Essential Tools for Python: https://buildmedia.readthedocs.org/media/pdf/essential-python-tools/latest/essential-python-tools.pdf
+
+* Using Pylint in Jupyter notebooks: https://stackoverflow.com/questions/50358327/using-pylint-in-ipython-jupyter-notebook
+
+* Other code checkers: https://stackoverflow.com/questions/26126853/verifying-pep8-in-ipython-notebook-code
+
+* Which linter to use: https://www.reddit.com/r/Python/comments/82hgzm/any_advantages_of_flake8_over_pylint/
