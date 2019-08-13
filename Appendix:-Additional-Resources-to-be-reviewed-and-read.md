@@ -250,3 +250,6 @@ Code Review & Linters:
 * Other code checkers: https://stackoverflow.com/questions/26126853/verifying-pep8-in-ipython-notebook-code
 
 * Which linter to use: https://www.reddit.com/r/Python/comments/82hgzm/any_advantages_of_flake8_over_pylint/
+
+* Bandit (Linter): https://developer.rackspace.com/blog/getting-started-with-bandit/
+
