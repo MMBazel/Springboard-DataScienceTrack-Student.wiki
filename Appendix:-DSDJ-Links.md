@@ -36,4 +36,5 @@ Let me know your thoughts on this and where i can improve further.
 * https://markmanson.net/do-something
 * http://18.222.217.177/house_price_project/
 * https://case.edu/datascience/sites/case.edu.datascience/files/2018-06/Leek-ADataAnalysisStructureAndOrganizing.pdf
-*  
+*  https://towardsdatascience.com/my-secret-sauce-to-be-in-top-2-of-a-kaggle-competition-57cff0677d3c
+* https://tech.instacart.com/predicting-real-time-availability-of-200-million-grocery-items-in-us-canada-stores-61f43a16eafe
