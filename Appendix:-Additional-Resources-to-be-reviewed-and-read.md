@@ -237,3 +237,6 @@ When to use which visualization packages?:
 
 Understanding a grammar of graphics:
 *  http://vita.had.co.nz/papers/layered-grammar.pdf
+
+Installing from Jupyter notebook:
+* https://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/
