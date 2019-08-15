@@ -38,3 +38,8 @@ Let me know your thoughts on this and where i can improve further.
 * https://case.edu/datascience/sites/case.edu.datascience/files/2018-06/Leek-ADataAnalysisStructureAndOrganizing.pdf
 *  https://towardsdatascience.com/my-secret-sauce-to-be-in-top-2-of-a-kaggle-competition-57cff0677d3c
 * https://tech.instacart.com/predicting-real-time-availability-of-200-million-grocery-items-in-us-canada-stores-61f43a16eafe
+
+* https://pypi.org/project/pyforest/0.1.1/
+* https://jakevdp.github.io/blog/2017/03/03/reproducible-data-analysis-in-jupyter/
+* https://university.custora.com/for-data-scientists
+* 
