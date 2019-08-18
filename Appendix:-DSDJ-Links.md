@@ -42,4 +42,5 @@ Let me know your thoughts on this and where i can improve further.
 * https://pypi.org/project/pyforest/0.1.1/
 * https://jakevdp.github.io/blog/2017/03/03/reproducible-data-analysis-in-jupyter/
 * https://university.custora.com/for-data-scientists
-* 
+* https://thenewstack.io/3-new-techniques-for-data-dimensionality-reduction-in-machine-learning/
+* https://realpython.com/inheritance-composition-python/
