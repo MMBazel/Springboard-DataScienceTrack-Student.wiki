@@ -46,3 +46,4 @@ Let me know your thoughts on this and where i can improve further.
 * https://realpython.com/inheritance-composition-python/
 
 * http://drivendata.github.io/cookiecutter-data-science/
+* https://arxiv.org/ftp/arxiv/papers/1810/1810.08055.pdf
