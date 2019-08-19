@@ -44,3 +44,5 @@ Let me know your thoughts on this and where i can improve further.
 * https://university.custora.com/for-data-scientists
 * https://thenewstack.io/3-new-techniques-for-data-dimensionality-reduction-in-machine-learning/
 * https://realpython.com/inheritance-composition-python/
+
+* http://drivendata.github.io/cookiecutter-data-science/
