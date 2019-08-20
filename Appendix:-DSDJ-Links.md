@@ -47,3 +47,34 @@ Let me know your thoughts on this and where i can improve further.
 
 * http://drivendata.github.io/cookiecutter-data-science/
 * https://arxiv.org/ftp/arxiv/papers/1810/1810.08055.pdf
+
+* https://www.notion.so/The-Best-Artificial-Intelligence-Machine-Learning-and-Data-Science-Resources-b3b97fa097b747698e87fd3badc657cf
+
+* https://mrdbourke.com/blog/aimastersdegree
+
+* https://towardsdatascience.com/6-techniques-which-help-me-study-machine-learning-five-days-per-week-fb3e889fad80
+* https://towardsdatascience.com/deploy-a-machine-learning-model-as-an-api-on-aws-43e92d08d05b
+
+
+
+
+Sri Harsha Ravi 12:31 AM
+@channel I have been provided with the take home challenge which contains the 8 million rows Data in the attached format. They have asked me to build the below 4 models:
+Churn/Customer Retention: Predict gain in Revenue with improved Customer Retention.
+Predictive Customer Lifetime Modelling: Predict future activities of customer segments and provide recommendations for customer targeting
+Inventory Management: Assist the business in making better Inventory decisions through patterns observed in the data
+Market Basket Analysis: Provide cross-sell recommendations based on basket / shopping cart analysis
+I am wondering how to approach it. Can you please help me with your valuable suggestions. Thank you in advance (edited) 
+Data.PNG 
+Data.PNG
+
+
+* https://cntk.ai/pythondocs/CNTK_104_Finance_Timeseries_Basic_with_Pandas_Numpy.html
+
+* http://danielweitzenfeld.github.io/passtheroc/blog/2015/01/19/s-b-g/
+* https://medium.com/googleplaydev/predicting-your-apps-monetization-future-27180e82ae34
+* http://brucehardie.com/papers/018/fader_et_al_mksc_05.pdf
+* http://benalexkeen.com/bg-nbd-model-for-customer-base-analysis-in-python/
+
+
+* https://www.datascienceatthecommandline.com/
