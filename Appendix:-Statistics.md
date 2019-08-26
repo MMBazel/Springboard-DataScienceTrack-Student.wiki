@@ -6,3 +6,4 @@
 * https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/
 * https://www.youtube.com/watch?v=HPC42U9xtQY
 * https://www.slideshare.net/PyData/python-and-the-holy-grail-of-causal-inference-dennis-ramondt-huib-keemink
+* https://www.gigacalculator.com/calculators/power-sample-size-calculator.php
