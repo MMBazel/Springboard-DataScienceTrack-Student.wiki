@@ -8,9 +8,10 @@
 * https://www.slideshare.net/PyData/python-and-the-holy-grail-of-causal-inference-dennis-ramondt-huib-keemink
 
 
-Power Analysis & A/B Testing:
+### Power Analysis & A/B Testing:
 * Really good read of AB testing at Stack Overflow: https://stackoverflow.blog/2017/10/17/power-calculations-p-values-ab-testing-stack-overflow/
 * Another good read with links: http://varianceexplained.org/r/bayesian-ab-testing/
+* Start a blog: http://varianceexplained.org/r/start-blog/
 * https://www.statisticshowto.datasciencecentral.com/statistical-power/
 * https://stats.idre.ucla.edu/other/mult-pkg/seminars/intro-power/
 * https://www.gigacalculator.com/calculators/power-sample-size-calculator.php
@@ -22,4 +23,3 @@ Power Analysis & A/B Testing:
 * https://medium.com/collaborne-engineering/unlocking-a-b-testing-part-one-set-up-and-execution-cb9c618f250f
 * https://medium.com/collaborne-engineering/unlocking-a-b-testing-part-2-evaluation-and-power-analysis-2dbae7632289
 * https://analysights.wordpress.com/2010/05/25/using-statistics-to-evaluate-a-promotion/
-* 
