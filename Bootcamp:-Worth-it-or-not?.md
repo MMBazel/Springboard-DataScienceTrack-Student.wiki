@@ -84,6 +84,8 @@ I'm about month 2 into the plan and curated the learning materials from various 
 As much as possible I try to focus on materials I've already paid for or are free (aside from some personal development, scrum and code smithing books purchased based on Kyle's recommendations [https://www.linkedin.com/pulse/15-unconventional-book-recommendations-data-kyle-mckiou/](https://www.linkedin.com/pulse/15-unconventional-book-recommendations-data-kyle-mckiou/)). I've heavily used DataCamp to continue my learning (I have another 2-3 months), I have access to LinkedIn learning as part of my job seeker subscription, and am obsessive about documenting resources that pop up from different community channels, slacks, newsletters, etc. 
 
 
+***
+
 
 ### In your opinion, are small startups or larger, more-established companies likely to be open to bootcamp grads?
 
