@@ -253,3 +253,15 @@ Code Review & Linters:
 
 * Bandit (Linter): https://developer.rackspace.com/blog/getting-started-with-bandit/
 
+* Writing good unit tests: https://dev.to/itnext/writing-good-unit-tests-a-step-by-step-tutorial-1l4f
+
+* Pair Programming Patterns: https://dev.to/rfornal/pair-programming-patterns-384o
+
+* Building Profitable Side Projects: https://dev.to/csallen/three-tips-for-building-profitable-side-projects-3lmf
+
+* Are you a mediocre developer: https://dev.to/yaser/are-you-a-mediocre-developer-me-too-34ed
+
+* Interview Study Guide for software Engineers: https://dev.to/seattledataguy/the-interview-study-guide-for-software-engineers-764
+
+
+* IndieHackers: https://www.indiehackers.com/
