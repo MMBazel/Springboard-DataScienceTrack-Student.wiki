@@ -265,3 +265,17 @@ Code Review & Linters:
 
 
 * IndieHackers: https://www.indiehackers.com/
+
+
+
+
+* https://towardsdatascience.com/why-youre-not-a-job-ready-data-scientist-yet-1a0d73f15012
+* https://towardsdatascience.com/what-70-of-data-science-learners-do-wrong-ac35326219e4
+* https://towardsdatascience.com/10-simple-hacks-to-speed-up-your-data-analysis-in-python-ec18c6396e6b
+* https://towardsdatascience.com/top-10-statistics-mistakes-made-by-data-scientists-2d58ccf12ab1
+* https://www.udemy.com/master-the-coding-interview-data-structures-algorithms/learn/lecture/12202018#overview
+* https://realpython.com/python-testing/
+* https://www.kaggle.com/tammyrotem/ab-tests-with-python/data
+* https://measuringu.com/statistically-significant/
+* https://github.com/dwyl/learn-ab-and-multivariate-testing
+* http://www.pythonlikeyoumeanit.com/index.html
