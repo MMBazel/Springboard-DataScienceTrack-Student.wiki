@@ -279,3 +279,6 @@ Code Review & Linters:
 * https://measuringu.com/statistically-significant/
 * https://github.com/dwyl/learn-ab-and-multivariate-testing
 * http://www.pythonlikeyoumeanit.com/index.html
+
+
+https://towardsdatascience.com/automated-machine-learning-hyperparameter-tuning-in-python-dfda59b72f8a
