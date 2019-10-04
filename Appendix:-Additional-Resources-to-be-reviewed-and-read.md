@@ -282,3 +282,17 @@ Code Review & Linters:
 
 
 https://towardsdatascience.com/automated-machine-learning-hyperparameter-tuning-in-python-dfda59b72f8a
+
+https://blog.usejournal.com/how-to-get-your-product-and-engineering-teams-running-like-clockwork-8c5c342721df
+
+
+https://towardsdatascience.com/data-science-project-flow-for-startups-282a93d4508d
+
+
+https://www.dataengineeringpodcast.com/
+
+
+https://www.youtube.com/watch?v=8jIgng-ViPU
+
+
+https://www.youtube.com/watch?v=0cEfe9mSatM
