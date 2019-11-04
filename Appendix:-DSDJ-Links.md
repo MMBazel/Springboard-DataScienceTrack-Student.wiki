@@ -80,3 +80,4 @@ Data.PNG
 * https://www.datascienceatthecommandline.com/
 * https://medium.com/@rchang/my-two-year-journey-as-a-data-scientist-at-twitter-f0c13298aee6
 * https://www.boozallen.com/content/dam/boozallen_site/sig/pdf/publications/2015-field-guide-to-data-science.pdf
+* 
