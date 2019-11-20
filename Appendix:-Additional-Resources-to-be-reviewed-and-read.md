@@ -299,3 +299,11 @@ https://www.youtube.com/watch?v=0cEfe9mSatM
 
 
 http://www.pythontutor.com/
+
+
+Regularization:
+* https://www.quora.com/What-is-regularization-in-machine-learning
+* https://towardsdatascience.com/regularization-in-machine-learning-76441ddcf99a
+* https://en.wikipedia.org/wiki/Regularization_(mathematics)#Regularization_in_statistics_and_machine_learning
+* https://www.quora.com/What-is-the-difference-between-L1-and-L2-regularization-How-does-it-solve-the-problem-of-overfitting-Which-regularizer-to-use-and-when
+* https://towardsdatascience.com/l1-and-l2-regularization-methods-ce25e7fc831c
