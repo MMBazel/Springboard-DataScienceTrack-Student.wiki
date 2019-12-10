@@ -307,3 +307,13 @@ Regularization:
 * https://en.wikipedia.org/wiki/Regularization_(mathematics)#Regularization_in_statistics_and_machine_learning
 * https://www.quora.com/What-is-the-difference-between-L1-and-L2-regularization-How-does-it-solve-the-problem-of-overfitting-Which-regularizer-to-use-and-when
 * https://towardsdatascience.com/l1-and-l2-regularization-methods-ce25e7fc831c
+
+
+Tutorials on various items:
+* https://www.datacamp.com/community/tutorials/tutorial-jupyter-notebook
+* https://www.datacamp.com/community/tutorials/machine-learning-python
+* https://www.datacamp.com/community/tutorials/social-network-analysis-python
+* https://www.datacamp.com/community/tutorials/facebook-chatbot-python-deploy
+* https://www.datacamp.com/community/tutorials/machine-deep-learning
+* https://www.datacamp.com/community/tutorials/deep-learning-python
+* https://www.datacamp.com/community/tutorials/time-series-analysis-tutorial
