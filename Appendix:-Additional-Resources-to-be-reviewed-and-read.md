@@ -484,3 +484,9 @@ If you're using google analytics: https://support.google.com/analytics/topic/163
 
 
 https://cedar.buffalo.edu/~srihari/CSE676/
+
+
+
+***
+
+https://deeplearning.mit.edu/ - Deep Learning
